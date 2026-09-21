@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciar sesión | CUNDARI Consultoría & Gestión</title>
+<meta name="description" content="Acceso al portal de clientes de CUNDARI Consultoría & Gestión.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+<nav>
+  <a href="index.html#inicio" class="logo-link">
+    <img src="assets/img/logo-completo.png" alt="CUNDARI Consultoría & Gestión">
+  </a>
+  <ul class="nav-links">
+    <li class="has-dropdown">
+      <a href="index.html#servicios">Servicios <i class="fas fa-chevron-down nav-caret"></i></a>
+      <ul class="dropdown">
+        <li><a href="index.html#servicios">Todos los servicios</a></li>
+        <li><a href="organismos/caba.html">CABA</a></li>
+        <li><a href="organismos/pba.html">PBA</a></li>
+        <li><a href="organismos/renar.html">RENAR (ex ANMAC)</a></li>
+        <li><a href="organismos/pna.html">PNA</a></li>
+        <li><a href="organismos/proteccion-datos.html">Protección de Datos</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="quienes-somos.html">Nosotros <i class="fas fa-chevron-down nav-caret"></i></a>
+      <ul class="dropdown">
+        <li><a href="quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="quienes-somos.html#proceso">Cómo trabajamos</a></li>
+        <li><a href="quienes-somos.html#elegirnos">Por qué elegirnos</a></li>
+        <li><a href="quienes-somos.html#equipo">Nuestro equipo</a></li>
+        <li><a href="novedades.html">Novedades</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="faq.html">Recursos <i class="fas fa-chevron-down nav-caret"></i></a>
+      <ul class="dropdown">
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="aranceles.html">Aranceles y valores</a></li>
+      </ul>
+    </li>
+  </ul>
+  <div class="nav-actions">
+    <a class="btn-login" href="login.html" aria-label="Iniciar sesión" title="Iniciar sesión"><i class="fas fa-circle-user"></i></a>
+    <button class="cta-button" onclick="window.location.href='index.html#contacto'">Solicitar asesoramiento</button>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+</header>
+
+<section class="login-section">
+  <div class="login-card">
+    <div class="login-icon"><i class="fas fa-circle-user"></i></div>
+    <h2>Portal de clientes</h2>
+    <p class="login-sub">Iniciá sesión para ver el estado de tus gestiones</p>
+
+    <form id="loginForm">
+      <div class="login-field">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" name="email" required placeholder="tu@email.com" autocomplete="username">
+      </div>
+      <div class="login-field">
+        <label for="loginPassword">Contraseña</label>
+        <div class="password-wrap">
+          <input type="password" id="loginPassword" name="password" required placeholder="••••••••" autocomplete="current-password">
+          <button type="button" class="password-toggle" id="togglePassword" aria-label="Mostrar contraseña"><i class="fas fa-eye"></i></button>
+        </div>
+      </div>
+      <div class="login-options">
+        <label class="remember-me"><input type="checkbox" name="remember"> Recordarme</label>
+        <a href="mailto:info@cundari.com.ar?subject=Recuperar%20contrase%C3%B1a">¿Olvidaste tu contraseña?</a>
+      </div>
+      <button type="submit" class="cta-button">Iniciar sesión</button>
+      <p class="login-form-note" id="loginFormNote"></p>
+    </form>
+
+    <p class="login-note">¿Sos cliente de CUNDARI y todavía no tenés tus credenciales?<br><a href="index.html#contacto">Escribinos para acceder a tu gestión →</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <img src="assets/img/logo-leyenda-completa.png" alt="CUNDARI Consultoría & Gestión">
+    <p>Especialistas en asesoramiento y gestión de seguridad privada en Argentina.</p>
+  </div>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>CUNDARI</h4>
+      <a href="index.html#inicio">Inicio</a>
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#organismos">Organismos</a>
+      <a href="quienes-somos.html">Quiénes somos</a>
+      <a href="index.html#clientes">Clientes</a>
+      <a href="novedades.html">Novedades</a>
+    </div>
+    <div class="footer-section">
+      <h4>Servicios</h4>
+      <a href="index.html#servicios">Habilitación de empresas de seguridad</a>
+      <a href="organismos/renar.html">RENAR (ex ANMAC)</a>
+      <a href="organismos/pna.html">Habilitación PNA</a>
+      <a href="organismos/proteccion-datos.html">Protección de datos personales</a>
+      <a href="faq.html">Preguntas frecuentes</a>
+      <a href="aranceles.html">Aranceles vigentes</a>
+    </div>
+    <div class="footer-section">
+      <h4>Legal</h4>
+      <a href="#">Política de privacidad</a>
+      <a href="#">Términos de servicio</a>
+      <a href="#">Ley Nacional de Protección de Datos</a>
+    </div>
+    <div class="footer-section">
+      <h4>Contacto</h4>
+      <a href="mailto:info@cundari.com.ar">info@cundari.com.ar</a>
+      <a href="tel:+5491141416053">+54 9 11 4141-6053</a>
+      <p style="font-size:13px;color:rgba(255,255,255,.55);margin-top:.5rem">Buenos Aires, Argentina</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 CUNDARI Consultoría & Gestión. Todos los derechos reservados.</p>
+    <a class="btn-baja" href="baja.html">Darse de baja</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById('togglePassword').addEventListener('click', function(){
+  var input = document.getElementById('loginPassword');
+  var icon = this.querySelector('i');
+  var isHidden = input.type === 'password';
+  input.type = isHidden ? 'text' : 'password';
+  icon.className = isHidden ? 'fas fa-eye-slash' : 'fas fa-eye';
+});
+
+document.getElementById('loginForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var note = document.getElementById('loginFormNote');
+  note.style.color = 'var(--text-muted)';
+  note.textContent = 'El portal de clientes está en desarrollo. Escribinos a info@cundari.com.ar para acceder a tu gestión.';
+});
+</script>
+</body>
+</html>

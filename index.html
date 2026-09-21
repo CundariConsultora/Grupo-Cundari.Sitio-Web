@@ -4,10 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CUNDARI Consultoría & Gestión | Seguridad Privada en Argentina</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "CUNDARI Consultoría & Gestión",
+  "description": "Asesoramiento y gestión integral en habilitaciones de seguridad privada ante organismos de control en Argentina.",
+  "url": "https://cundari.com.ar/",
+  "telephone": "+5491141416053",
+  "email": "info@cundari.com.ar",
+  "areaServed": ["Ciudad Autónoma de Buenos Aires", "Provincia de Buenos Aires", "Argentina"],
+  "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"}
+}
+</script>
 </head>
 <body>
 
@@ -17,28 +33,55 @@
     <img src="assets/img/logo-completo.png" alt="CUNDARI Consultoría & Gestión">
   </a>
   <ul class="nav-links">
-    <li><a href="#servicios">Servicios</a></li>
-    <li><a href="#proceso">Cómo trabajamos</a></li>
-    <li><a href="#nosotros">Por qué elegirnos</a></li>
-    <li><a href="#contacto">Contacto</a></li>
+    <li class="has-dropdown">
+      <a href="#servicios">Servicios <i class="fas fa-chevron-down nav-caret"></i></a>
+      <ul class="dropdown">
+        <li><a href="#servicios">Todos los servicios</a></li>
+        <li><a href="organismos/caba.html">CABA</a></li>
+        <li><a href="organismos/pba.html">PBA</a></li>
+        <li><a href="organismos/renar.html">RENAR (ex ANMAC)</a></li>
+        <li><a href="organismos/pna.html">PNA</a></li>
+        <li><a href="organismos/proteccion-datos.html">Protección de Datos</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="quienes-somos.html">Nosotros <i class="fas fa-chevron-down nav-caret"></i></a>
+      <ul class="dropdown">
+        <li><a href="quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="quienes-somos.html#proceso">Cómo trabajamos</a></li>
+        <li><a href="quienes-somos.html#elegirnos">Por qué elegirnos</a></li>
+        <li><a href="quienes-somos.html#equipo">Nuestro equipo</a></li>
+        <li><a href="novedades.html">Novedades</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="faq.html">Recursos <i class="fas fa-chevron-down nav-caret"></i></a>
+      <ul class="dropdown">
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="aranceles.html">Aranceles y valores</a></li>
+      </ul>
+    </li>
   </ul>
-  <button class="cta-button" onclick="alert('Gracias por tu interés. Contactanos para coordinar tu gestión.')">Solicitar asesoramiento</button>
+  <div class="nav-actions">
+    <a class="btn-login" href="login.html" aria-label="Iniciar sesión" title="Iniciar sesión"><i class="fas fa-circle-user"></i></a>
+    <button class="cta-button" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Solicitar asesoramiento</button>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
 </nav>
 </header>
 
 <section class="hero" id="inicio">
   <img class="hero-mark" src="assets/img/isotipo.png" alt="">
   <div class="hero-inner">
-    <span class="hero-badge">Especialistas en seguridad privada · Alcance nacional</span>
+    <span class="hero-badge">Especialistas en habilitaciones de seguridad privada</span>
     <h1>Asesoramiento y gestión integral en seguridad privada</h1>
     <p>En CUNDARI Consultoría & Gestión acompañamos a empresas de seguridad, agencias de vigilancia y particulares en habilitaciones, trámites ante organismos de control y cumplimiento normativo en todo el país.</p>
     <div class="hero-buttons">
-      <button class="btn-accent" onclick="alert('Solicitud enviada. Nos pondremos en contacto a la brevedad.')">Solicitar dictamen técnico</button>
+      <button class="btn-accent" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Solicitar asesoramiento</button>
       <button class="btn-outline-light" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">Ver servicios</button>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b>+10</b><span>Años de trayectoria</span></div>
-      <div class="stat"><b>100%</b><span>Gestión a distancia</span></div>
+      <div class="stat"><b>+15</b><span>Años de trayectoria</span></div>
       <div class="stat"><b>360°</b><span>Asesoramiento integral</span></div>
     </div>
   </div>
@@ -46,62 +89,131 @@
 
 <section class="section" id="servicios">
   <h2 class="section-title">Nuestros servicios</h2>
-  <p class="section-subtitle">Gestión integral para empresas y agencias de seguridad privada, desde la habilitación inicial hasta la operación diaria</p>
+  <p class="section-subtitle">Actuamos como Director Técnico y Responsable Técnico en CABA, Jefe de Seguridad en PBA, Director Técnico ante la PNA y Mandatario ante RENAR, gestionando de punta a punta la habilitación de tu empresa de seguridad privada.</p>
   <div class="services-grid">
     <div class="service-card">
-      <div class="service-icon"><i class="fas fa-file-shield"></i></div>
-      <h3>Habilitaciones en seguridad</h3>
-      <p>Alta y renovación de empresas de seguridad, vigiladores, custodios y directores técnicos ante los organismos de control.</p>
+      <div class="service-icon"><i class="fas fa-city"></i></div>
+      <h3>Habilitación en CABA</h3>
+      <p>Designación del Director Técnico para seguridad física y del Responsable Técnico para seguridad electrónica, y habilitación integral ante la Dirección General de Seguridad Privada y Custodia de Bienes.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-map-location-dot"></i></div>
+      <h3>Habilitación en PBA</h3>
+      <p>Habilitación de tu empresa y designación del Jefe de Seguridad ante la Dirección Provincial para la Gestión de la Seguridad Privada.</p>
     </div>
     <div class="service-card">
       <div class="service-icon"><i class="fas fa-vault"></i></div>
-      <h3>Materiales controlados</h3>
-      <p>Trámites ante ANMaC (ex RENAR) para uso de armas de fuego, transporte de caudales y empresas con servicios armados.</p>
+      <h3>RENAR (ex ANMAC) · Material registrado</h3>
+      <p>Actuamos como Mandatario de tu empresa para la inscripción y renovación de material registrado: armas de fuego, chalecos antibalas, CLU y portaciones.</p>
     </div>
     <div class="service-card">
       <div class="service-icon"><i class="fas fa-anchor"></i></div>
-      <h3>Habilitaciones PNA y PSA</h3>
-      <p>Gestión de habilitaciones para prestación de servicios de seguridad en puertos, vías navegables y aeropuertos.</p>
+      <h3>Habilitación PNA</h3>
+      <p>Designación del Director Técnico y gestión integral de la habilitación ante la Prefectura Naval Argentina para agencias de vigilancia privada.</p>
     </div>
     <div class="service-card">
-      <div class="service-icon"><i class="fas fa-scale-balanced"></i></div>
-      <h3>Dictamen técnico</h3>
-      <p>Informe detallado con los requisitos, normativa aplicable y viabilidad para habilitar tu empresa en tu jurisdicción.</p>
+      <div class="service-icon"><i class="fas fa-lock"></i></div>
+      <h3>Protección de datos personales</h3>
+      <p>Inscripción y cumplimiento de la Ley Nacional de Protección de Datos Personales para empresas de seguridad.</p>
     </div>
     <div class="service-card">
       <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
       <h3>Capacitación y cursos</h3>
       <p>Gestión de cursos iniciales y de actualización para vigiladores con y sin armas, directores técnicos y supervisores.</p>
     </div>
-    <div class="service-card">
-      <div class="service-icon"><i class="fas fa-file-signature"></i></div>
-      <h3>Renovaciones y trámites</h3>
-      <p>Seguimiento de vencimientos, renovaciones periódicas y presentaciones ante organismos de control para que nunca pierdas tu habilitación.</p>
+  </div>
+</section>
+
+<section class="section organismos-section" id="organismos">
+  <h2 class="section-title">Organismos ante los que gestionamos</h2>
+  <p class="section-subtitle">Conocemos en profundidad los requisitos y la normativa de cada jurisdicción y organismo de control</p>
+
+  <div class="organismos-grid">
+    <a class="organismo-card" href="organismos/caba.html">
+      <div class="organismo-icon"><i class="fas fa-city"></i></div>
+      <h4>CABA</h4>
+      <span class="organismo-role">Director Técnico / Responsable Técnico</span>
+      <p>Habilitación y renovación de empresas de seguridad privada ante el Gobierno de la Ciudad de Buenos Aires.</p>
+      <span class="organismo-link">Ver detalle →</span>
+    </a>
+    <a class="organismo-card" href="organismos/pba.html">
+      <div class="organismo-icon"><i class="fas fa-map-location-dot"></i></div>
+      <h4>PBA</h4>
+      <span class="organismo-role">Jefe de Seguridad</span>
+      <p>Trámites ante el Ministerio de Seguridad de la Provincia de Buenos Aires para agencias y prestadores.</p>
+      <span class="organismo-link">Ver detalle →</span>
+    </a>
+    <a class="organismo-card" href="organismos/renar.html">
+      <div class="organismo-icon"><i class="fas fa-vault"></i></div>
+      <h4>RENAR (ex ANMAC)</h4>
+      <span class="organismo-role">Mandatario</span>
+      <p>Inscripción y renovación de material registrado: armas, chalecos antibalas, CLU y portaciones.</p>
+      <span class="organismo-link">Ver detalle →</span>
+    </a>
+    <a class="organismo-card" href="organismos/pna.html">
+      <div class="organismo-icon"><i class="fas fa-anchor"></i></div>
+      <h4>PNA</h4>
+      <span class="organismo-role">Director Técnico</span>
+      <p>Habilitación de agencias de vigilancia privada ante la Prefectura Naval Argentina.</p>
+      <span class="organismo-link">Ver detalle →</span>
+    </a>
+    <a class="organismo-card" href="organismos/proteccion-datos.html">
+      <div class="organismo-icon"><i class="fas fa-lock"></i></div>
+      <h4>Protección de Datos</h4>
+      <span class="organismo-role">Cumplimiento normativo</span>
+      <p>Inscripción conforme la Ley Nacional de Protección de Datos Personales.</p>
+      <span class="organismo-link">Ver detalle →</span>
+    </a>
+  </div>
+</section>
+
+<section class="section about-teaser">
+  <div class="about-teaser-inner">
+    <div>
+      <h2 class="section-title" style="text-align:left;margin-bottom:.8rem">Quiénes somos</h2>
+      <p style="color:var(--text-secondary);max-width:520px">Hace más de 15 años acompañamos a empresas de seguridad privada en sus habilitaciones. Conocé nuestro equipo, cómo trabajamos y por qué las empresas del sector confían en nosotros.</p>
     </div>
+    <a class="btn-outline" href="quienes-somos.html">Conocé más sobre nosotros →</a>
   </div>
 </section>
 
-<section class="section features-section" id="nosotros">
-  <h2 class="section-title">Por qué elegirnos</h2>
-  <p class="section-subtitle">Lo que nos distingue en el acompañamiento a empresas de seguridad privada</p>
-  <div class="features-grid">
-    <div class="feature-item"><i class="fas fa-circle-check feature-check"></i><div class="feature-text"><h4>Especialización exclusiva</h4><p>Nos dedicamos únicamente a seguridad privada: habilitaciones, materiales controlados y cumplimiento normativo.</p></div></div>
-    <div class="feature-item"><i class="fas fa-circle-check feature-check"></i><div class="feature-text"><h4>Cobertura nacional</h4><p>Conocemos la normativa y los organismos de control de todas las jurisdicciones del país.</p></div></div>
-    <div class="feature-item"><i class="fas fa-circle-check feature-check"></i><div class="feature-text"><h4>Gestión a distancia</h4><p>Trabajamos con plataformas digitales y Trámites a Distancia (TAD), sin importar dónde te encuentres.</p></div></div>
-    <div class="feature-item"><i class="fas fa-circle-check feature-check"></i><div class="feature-text"><h4>Actualización constante</h4><p>Seguimos de cerca los cambios normativos, tasas y resoluciones de cada organismo regulador.</p></div></div>
-    <div class="feature-item"><i class="fas fa-circle-check feature-check"></i><div class="feature-text"><h4>Comunicación clara</h4><p>Informamos cada etapa del trámite en un lenguaje simple, sin tecnicismos innecesarios.</p></div></div>
-    <div class="feature-item"><i class="fas fa-circle-check feature-check"></i><div class="feature-text"><h4>Dictamen técnico previo</h4><p>Evaluamos la viabilidad de tu habilitación antes de iniciar cualquier gestión, ahorrando tiempo y costos.</p></div></div>
+<section class="section" id="alianzas">
+  <h2 class="section-title">Alianzas</h2>
+  <p class="section-subtitle">Trabajamos con una red de proveedores especializados para ofrecerte una solución integral</p>
+  <div class="alliances-row">
+    <div class="alliance-chip"><div class="alliance-icon"><i class="fas fa-stethoscope"></i></div><div><span class="alliance-name">Centro Médico Larrea</span><span class="alliance-cat">Medicina laboral y psicofísicos</span></div></div>
+    <div class="alliance-chip"><div class="alliance-icon"><i class="fas fa-umbrella"></i></div><div><span class="alliance-name">Nadia Ogaz Seguros</span><span class="alliance-cat">Seguros para empresas de seguridad</span></div></div>
   </div>
 </section>
 
-<section class="section" id="proceso">
-  <h2 class="section-title">Cómo trabajamos</h2>
-  <p class="section-subtitle">Un proceso simple y transparente, de principio a fin</p>
-  <div class="steps-grid">
-    <div class="step-card"><div class="step-num">1</div><h4>Consulta inicial</h4><p>Nos contás tu situación y objetivos. Sin costo ni compromiso.</p></div>
-    <div class="step-card"><div class="step-num">2</div><h4>Dictamen técnico</h4><p>Analizamos la normativa aplicable y te decimos exactamente qué necesitás.</p></div>
-    <div class="step-card"><div class="step-num">3</div><h4>Gestión del trámite</h4><p>Nos encargamos de la presentación y el seguimiento ante el organismo correspondiente.</p></div>
-    <div class="step-card"><div class="step-num">4</div><h4>Seguimiento continuo</h4><p>Te avisamos antes de cada vencimiento para que tu habilitación esté siempre vigente.</p></div>
+<section class="section clients-section" id="clientes">
+  <h2 class="section-title">Empresas que confían en nosotros</h2>
+  <p class="section-subtitle">Acompañamos a agencias y empresas de seguridad privada de todo el país en sus habilitaciones y trámites</p>
+  <div class="clients-marquee">
+    <div class="clients-track">
+      <div class="client-chip"><img src="assets/img/clients/delplata.png" alt="Del Plata Seguridad Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/greenarmor.svg" alt="Green Armor Sa" loading="lazy"></div>
+      <div class="client-chip client-chip-dark"><img src="assets/img/clients/koner.png" alt="Koner Seguridad Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/koru.png" alt="Koru Seguridad Integral Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/mbseguridad.png" alt="Mb Seguridad" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/monitoreointeligente.png" alt="Monitoreo Inteligente Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/monitoreomayorista.png" alt="Monitoreo Mayorista Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/primeseguridad.jpg" alt="Prime Seguridad Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/redguard.jpg" alt="Redguard Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/segelgadol.png" alt="Segel Gadol Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/proguard.png" alt="Proguard Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/delplata.png" alt="Del Plata Seguridad Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/greenarmor.svg" alt="Green Armor Sa" loading="lazy"></div>
+      <div class="client-chip client-chip-dark"><img src="assets/img/clients/koner.png" alt="Koner Seguridad Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/koru.png" alt="Koru Seguridad Integral Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/mbseguridad.png" alt="Mb Seguridad" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/monitoreointeligente.png" alt="Monitoreo Inteligente Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/monitoreomayorista.png" alt="Monitoreo Mayorista Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/primeseguridad.jpg" alt="Prime Seguridad Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/redguard.jpg" alt="Redguard Sa" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/segelgadol.png" alt="Segel Gadol Srl" loading="lazy"></div>
+      <div class="client-chip"><img src="assets/img/clients/proguard.png" alt="Proguard Srl" loading="lazy"></div>
+    </div>
   </div>
 </section>
 
@@ -110,16 +222,78 @@
   <p class="section-subtitle">Empresas de seguridad que confiaron en nuestra gestión</p>
   <div class="testimonials-grid">
     <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"El equipo entendió perfectamente mis necesidades. El resultado superó todas mis expectativas. Altamente recomendado."</p><p class="testimonial-author">María García</p><p class="testimonial-role">Gerente de Operaciones, empresa de vigilancia</p></div>
-    <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"El dictamen técnico nos permitió entender exactamente qué necesitábamos antes de invertir tiempo y dinero."</p><p class="testimonial-author">Juan Rodríguez</p><p class="testimonial-role">Director Técnico, agencia de custodia</p></div>
+    <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"El relevamiento inicial nos permitió entender exactamente qué necesitábamos antes de invertir tiempo y dinero."</p><p class="testimonial-author">Juan Rodríguez</p><p class="testimonial-role">Director Técnico, agencia de custodia</p></div>
     <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Profesionales y con muy buena comunicación durante todo el proceso de habilitación ante PNA."</p><p class="testimonial-author">Sofía López</p><p class="testimonial-role">Titular, empresa de seguridad portuaria</p></div>
   </div>
 </section>
 
+<section class="section" id="novedades">
+  <h2 class="section-title">Novedades</h2>
+  <p class="section-subtitle">Normativa, guías y novedades del sector de la seguridad privada</p>
+  <div class="news-hub">
+    <a class="news-featured" href="novedades.html#n1">
+      <div class="news-thumb"><img src="assets/img/novedades/caba-logo.svg" alt="Gobierno de la Ciudad de Buenos Aires" loading="lazy"></div>
+      <span class="news-tag">CABA · Normativa</span>
+      <h3>Nuevas herramientas para agilizar el alta de vigiladores sin arma en CABA</h3>
+      <p>La DGSPCB incorporó el Programa SecundarT y el Alta Temprana Web para acelerar la habilitación de personal.</p>
+      <span class="news-date">2026</span>
+    </a>
+    <div class="news-mid">
+      <a class="news-mid-card" href="novedades.html#n2">
+        <div class="news-thumb"><img src="assets/img/novedades/renar-logo.jpg" alt="RENAR" loading="lazy"></div>
+        <div class="news-mid-body">
+          <span class="news-tag">RENAR</span>
+          <h4>RENAR elimina la renovación periódica de la CLU para fuerzas en actividad</h4>
+          <span class="news-date">Julio 2025</span>
+        </div>
+      </a>
+      <a class="news-mid-card" href="novedades.html#n3">
+        <div class="news-thumb"><img src="assets/img/novedades/pba-logo.svg" alt="Provincia de Buenos Aires" loading="lazy"></div>
+        <div class="news-mid-body">
+          <span class="news-tag">PBA · Tasas</span>
+          <h4>Actualización de tasas para empresas de seguridad privada en la Provincia</h4>
+          <span class="news-date">Abril 2025</span>
+        </div>
+      </a>
+    </div>
+    <div class="news-list">
+      <a class="news-list-item" href="novedades.html#n4"><span class="news-tag">Guía</span><h5>¿Qué es el CLU y quién debe tramitarlo?</h5></a>
+      <a class="news-list-item" href="novedades.html#n5"><span class="news-tag">Normativa</span><h5>Renovar a tiempo: por qué es clave para tu empresa</h5></a>
+      <a class="news-list-item" href="novedades.html#n6"><span class="news-tag">Guía</span><h5>Seguridad física vs. electrónica: requisitos ante los organismos de control</h5></a>
+      <a class="news-list-item" href="novedades.html#n7"><span class="news-tag">Protección de datos</span><h5>¿Tu empresa está alcanzada por la Ley 25.326?</h5></a>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:2rem">
+    <a class="btn-outline" href="novedades.html">Ver todas las novedades →</a>
+  </div>
+</section>
+
 <section class="section" id="contacto">
-  <div class="cta-section">
-    <h2>¿Necesitás habilitar tu empresa de seguridad?</h2>
-    <p>Contactanos y te asesoramos sobre los requisitos, la normativa y los pasos a seguir.</p>
-    <button class="btn-accent" onclick="alert('Contacto: info@cundari.com.ar')">Solicitar consulta gratuita</button>
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <h2>¿Necesitás habilitar tu empresa de seguridad?</h2>
+      <p>Contanos tu situación y te asesoramos sobre los requisitos, la normativa y los pasos a seguir.</p>
+      <div class="contact-details">
+        <a href="tel:+5491141416053"><i class="fas fa-phone"></i> +54 9 11 4141-6053</a>
+        <a href="mailto:info@cundari.com.ar"><i class="fas fa-envelope"></i> info@cundari.com.ar</a>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <input type="hidden" name="access_key" value="2154fe27-d163-4656-a463-908c695f9c7f">
+      <input type="hidden" name="subject" value="Nueva consulta desde el sitio web de CUNDARI">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <label>Nombre y apellido
+        <input type="text" name="name" required placeholder="Tu nombre y apellido">
+      </label>
+      <label>Email
+        <input type="email" name="email" required placeholder="tu@email.com">
+      </label>
+      <label>Contanos tu consulta
+        <textarea name="message" rows="4" required placeholder="Describí brevemente qué necesitás"></textarea>
+      </label>
+      <button type="submit" class="btn-accent">Enviar consulta</button>
+      <p class="contact-form-note" id="contactFormNote"></p>
+    </form>
   </div>
 </section>
 
@@ -133,33 +307,96 @@
       <h4>CUNDARI</h4>
       <a href="#inicio">Inicio</a>
       <a href="#servicios">Servicios</a>
-      <a href="#proceso">Cómo trabajamos</a>
-      <a href="#nosotros">Por qué elegirnos</a>
+      <a href="#organismos">Organismos</a>
+      <a href="quienes-somos.html">Quiénes somos</a>
+      <a href="#clientes">Clientes</a>
+      <a href="novedades.html">Novedades</a>
     </div>
     <div class="footer-section">
       <h4>Servicios</h4>
-      <a href="#servicios">Habilitaciones en seguridad</a>
-      <a href="#servicios">Materiales controlados</a>
-      <a href="#servicios">Trámites PNA y PSA</a>
-      <a href="#servicios">Dictamen técnico</a>
+      <a href="#servicios">Habilitación de empresas de seguridad</a>
+      <a href="#servicios">RENAR (ex ANMAC)</a>
+      <a href="#servicios">Habilitación PNA</a>
+      <a href="#servicios">Protección de datos personales</a>
+      <a href="faq.html">Preguntas frecuentes</a>
+      <a href="aranceles.html">Aranceles vigentes</a>
     </div>
     <div class="footer-section">
       <h4>Legal</h4>
       <a href="#">Política de privacidad</a>
       <a href="#">Términos de servicio</a>
-      <a href="#">Ley 25.326 de Protección de Datos</a>
+      <a href="#">Ley Nacional de Protección de Datos</a>
     </div>
     <div class="footer-section">
       <h4>Contacto</h4>
       <a href="mailto:info@cundari.com.ar">info@cundari.com.ar</a>
-      <a href="tel:+541100000000">+54 11 0000-0000</a>
+      <a href="tel:+5491141416053">+54 9 11 4141-6053</a>
       <p style="font-size:13px;color:rgba(255,255,255,.55);margin-top:.5rem">Buenos Aires, Argentina</p>
     </div>
   </div>
   <div class="footer-bottom">
     <p>© 2026 CUNDARI Consultoría & Gestión. Todos los derechos reservados.</p>
+    <a class="btn-baja" href="baja.html">Darse de baja</a>
   </div>
 </footer>
+
+<div class="floating-actions">
+  <a class="fab fab-whatsapp" href="https://wa.me/5491141416053?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button class="fab fab-faq" id="faqFabButton" aria-label="Preguntas frecuentes" aria-expanded="false">?</button>
+  <div class="faq-panel" id="faqPanel">
+    <h5>Preguntas frecuentes</h5>
+    <ul class="faq-panel-list" id="faqPanelList">
+      <li><button type="button" data-a="Sí. Requiere la inscripción de la empresa, la designación del Director Técnico y la habilitación de cada guardia ante la Dirección General de Seguridad Privada de la Ciudad.">¿Necesito habilitar mi empresa en CABA?</button><div class="faq-panel-answer"></div></li>
+      <li><button type="button" data-a="En general ronda entre 60 y 90 días desde la presentación completa, según la carga del organismo y la jurisdicción.">¿Cuánto tarda una habilitación?</button><div class="faq-panel-answer"></div></li>
+      <li><button type="button" data-a="La CLU (Credencial de Legítimo Usuario) tiene una vigencia de 5 años y conviene iniciar la renovación dentro de los 90 días previos al vencimiento.">¿Cada cuánto se renueva la CLU?</button><div class="faq-panel-answer"></div></li>
+      <li><button type="button" data-a="Sí, si tratás legajos, videovigilancia o datos de clientes en general estás alcanzado por la Ley 25.326 y debés inscribirte ante la AAIP.">¿Debo inscribirme en Protección de Datos?</button><div class="faq-panel-answer"></div></li>
+    </ul>
+    <div class="faq-panel-foot">
+      <a href="faq.html">Ver todas las preguntas →</a>
+      <a href="https://wa.me/5491141416053" target="_blank" rel="noopener">Escribinos →</a>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var form = this;
+  var note = document.getElementById('contactFormNote');
+  var button = form.querySelector('button[type="submit"]');
+  var originalLabel = button.textContent;
+
+  button.disabled = true;
+  button.textContent = 'Enviando...';
+  note.textContent = '';
+  note.style.color = '';
+
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify(Object.fromEntries(new FormData(form)))
+  })
+  .then(function(res){ return res.json(); })
+  .then(function(data){
+    if (data.success) {
+      form.reset();
+      note.style.color = '#1D9E75';
+      note.textContent = '¡Gracias! Tu consulta fue enviada. Te vamos a contactar a la brevedad.';
+    } else {
+      throw new Error(data.message || 'Error desconocido');
+    }
+  })
+  .catch(function(){
+    note.style.color = '#e05c5c';
+    note.textContent = 'No pudimos enviar tu consulta. Escribinos directamente a info@cundari.com.ar o llamanos al +54 9 11 4141-6053.';
+  })
+  .finally(function(){
+    button.disabled = false;
+    button.textContent = originalLabel;
+  });
+});
+</script>
 
 </body>
 </html>
