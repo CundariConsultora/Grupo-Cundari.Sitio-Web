@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CUNDARI Consultoria & Gestion//Calendario//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CUNDARI - Vencimientos de seguridad privada
+BEGIN:VEVENT
+UID:cundari-2026-10-01-caba@cundari.com.ar
+DTSTAMP:20260921T120000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:CABA: Nuevo trimestre: valor de la Unidad Tarifaria
+DESCRIPTION:Verificá el nuevo valor de la Unidad Tarifaria con que se calculan los aranceles y el monto mínimo del seguro de Responsabilidad Civil exigido por la DGSPCB: ambos se actualizan cada trimestre. Fuente: https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+URL:https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuevo trimestre: valor de la Unidad Tarifaria
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cundari-2027-01-01-caba@cundari.com.ar
+DTSTAMP:20260921T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CABA: Nuevo trimestre: valor de la Unidad Tarifaria
+DESCRIPTION:Verificá el nuevo valor de la Unidad Tarifaria con que se calculan los aranceles y el monto mínimo del seguro de Responsabilidad Civil exigido por la DGSPCB: ambos se actualizan cada trimestre. Fuente: https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+URL:https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuevo trimestre: valor de la Unidad Tarifaria
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cundari-2027-04-01-caba@cundari.com.ar
+DTSTAMP:20260921T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:CABA: Nuevo trimestre: valor de la Unidad Tarifaria
+DESCRIPTION:Verificá el nuevo valor de la Unidad Tarifaria con que se calculan los aranceles y el monto mínimo del seguro de Responsabilidad Civil exigido por la DGSPCB: ambos se actualizan cada trimestre. Fuente: https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+URL:https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuevo trimestre: valor de la Unidad Tarifaria
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cundari-2027-07-01-caba@cundari.com.ar
+DTSTAMP:20260921T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:CABA: Nuevo trimestre: valor de la Unidad Tarifaria
+DESCRIPTION:Verificá el nuevo valor de la Unidad Tarifaria con que se calculan los aranceles y el monto mínimo del seguro de Responsabilidad Civil exigido por la DGSPCB: ambos se actualizan cada trimestre. Fuente: https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+URL:https://buenosaires.gob.ar/gcaba_historico/direccion-general-de-tesoreria/unidad-tarifaria
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuevo trimestre: valor de la Unidad Tarifaria
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
