@@ -22,6 +22,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
 <link rel="manifest" href="../site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Novedades de CUNDARI" href="../feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap">
@@ -45,7 +46,11 @@
           <li><a href="../organismos/pba.html">PBA</a></li>
           <li><a href="../organismos/renar.html">RENAR (ex ANMAC)</a></li>
           <li><a href="../organismos/pna.html" aria-current="page">PNA</a></li>
+          <li><a href="../organismos/psa.html">PSA</a></li>
           <li><a href="../organismos/proteccion-datos.html">Protección de Datos</a></li>
+          <li><a href="../capacitacion.html">Capacitación</a></li>
+          <li><a href="../dictamenes-tecnicos.html">Dictámenes técnicos</a></li>
+          <li><a href="../cobertura-nacional.html">Cobertura nacional</a></li>
         </ul>
       </li>
       <li>
@@ -55,14 +60,17 @@
           <li><a href="../quienes-somos.html#proceso">Cómo trabajamos</a></li>
           <li><a href="../quienes-somos.html#elegirnos">Por qué elegirnos</a></li>
           <li><a href="../quienes-somos.html#equipo">Nuestro equipo</a></li>
-          <li><a href="../novedades.html">Novedades</a></li>
         </ul>
       </li>
       <li>
         <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-recursos">Recursos <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
         <ul class="site-nav__menu" id="menu-recursos">
+          <li><a href="../diagnostico.html">¿Qué habilitaciones necesito?</a></li>
+          <li><a href="../calendario.html">Calendario de vencimientos</a></li>
+          <li><a href="../aranceles.html">Aranceles y calculadora</a></li>
+          <li><a href="../guia-vigilador.html">Guía para postulantes a vigilador</a></li>
+          <li><a href="../novedades.html">Novedades y boletín</a></li>
           <li><a href="../faq.html">Preguntas frecuentes</a></li>
-          <li><a href="../aranceles.html">Aranceles y valores</a></li>
         </ul>
       </li>
       </ul>
@@ -84,14 +92,12 @@
       <nav aria-label="Ruta de navegación"><ol class="breadcrumb"><li><a href="../index.html">Inicio</a></li><li><a href="../index.html#servicios">Servicios</a></li><li aria-current="page">PNA</li></ol></nav>
       <h1 id="svc-title">Habilitación ante la Prefectura Naval Argentina</h1>
       <p class="svc-hero__lead">Gestión integral para agencias de vigilancia privada que operan en puertos, terminales y vías navegables.</p>
-      <dl class="svc-facts">
-        <div><dt>CUNDARI actúa como</dt><dd>Director Técnico</dd></div>
-        <div><dt>Marco normativo</dt><dd>Ordenanza N.º 1/94 (DPSJ)</dd></div>
-      </dl>
+      <dl class="svc-facts"><div><dt>CUNDARI actúa como</dt><dd>Director Técnico</dd></div><div><dt>Marco normativo</dt><dd>Ordenanza N.º 1/94 (DPSJ)</dd></div></dl>
       <div class="svc-hero__actions">
         <a class="btn btn--primary" href="../index.html?tramite=pna#contacto">Solicitar asesoramiento</a>
-        <a class="btn btn--on-dark" href="#requisitos">Ver requisitos</a>
+        <a class="btn btn--on-dark" href="#reparto">Ver qué hacemos y qué necesitás</a>
       </div>
+      <p class="stamp stamp--on-dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Contenido actualizado: <time>agosto de 2026</time><span class="stamp__sep" aria-hidden="true"></span>Fuente oficial: <a href="https://www.argentina.gob.ar/prefecturanaval" target="_blank" rel="noopener">Prefectura Naval Argentina<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></span></p>
     </div>
     <picture class="svc-hero__photo">
       <source media="(min-width: 900px)" srcset="../assets/img/organismos/pna-960.webp 960w, ../assets/img/organismos/pna-480.webp 480w" sizes="(min-width: 1200px) 460px, 40vw">
@@ -108,25 +114,29 @@
         <p>A través de su Régimen de Policía de Seguridad de la Navegación, la Prefectura Naval Argentina (PNA) regula y habilita a las agencias de vigilancia y custodia privada que prestan servicios en jurisdicción portuaria y en vías navegables, conforme a la Ordenanza N.º 1/94 (DPSJ). Toda empresa que preste seguridad dentro de puertos, terminales o instalaciones portuarias debe contar con esta habilitación además de la que corresponda a su jurisdicción de origen (CABA o PBA).</p>
       </div>
 
-      <h2>Qué gestionamos para vos</h2>
-      <ul class="svc-list">
+      <h2 id="reparto">Qué hacemos nosotros y qué aportás vos</h2>
+      <div class="split">
+        <div class="split__col">
+          <h3 class="split__title"><span class="owner owner--cundari">CUNDARI</span> Qué gestionamos</h3>
+          <ul class="svc-list">
           <li>Registro y habilitación de la agencia de vigilancia privada ante la Prefectura Naval Argentina.</li>
           <li>Renovación de la habilitación y actualización de la nómina de personal afectado a la jurisdicción portuaria.</li>
           <li>Gestión de la documentación del Director Técnico (certificado de antecedentes y psicofísico).</li>
           <li>Presentación de trámites a través del Sistema Único de Trámite a Distancia (TAD).</li>
           <li>Asesoramiento sobre el cumplimiento del Código PBIP cuando la agencia opera en instalaciones portuarias alcanzadas por ese régimen.</li>
-      </ul>
-
-      <div class="req-panel" id="requisitos">
-        <h2>Requisitos generales</h2>
-        <p class="req-panel__intro">Condiciones y documentación que exige el organismo.</p>
-        <ol class="req-list">
-          <li>Inscripción de la persona jurídica y de las personas físicas afectadas al servicio.</li>
-          <li>Certificado de antecedentes (reincidencia) y psicofísico del Director Técnico, con no más de 15 días de antigüedad al momento de la presentación.</li>
-          <li>Habilitación vigente en la jurisdicción de origen (CABA o PBA) como antecedente.</li>
-          <li>Cumplimiento de las medidas de seguridad exigidas por el Código PBIP, cuando corresponda.</li>
-          <li>Presentación a través del sistema de Trámites a Distancia (TAD).</li>
-        </ol>
+          </ul>
+        </div>
+        <div class="split__col req-panel" id="requisitos">
+          <h3 class="split__title"><span class="owner owner--empresa">Tu empresa</span> Requisitos generales</h3>
+          <p class="req-panel__intro">Condiciones y documentación que exige la normativa.</p>
+          <ol class="req-list">
+            <li>Inscripción de la persona jurídica y de las personas físicas afectadas al servicio.</li>
+            <li>Certificado de antecedentes (reincidencia) y psicofísico del Director Técnico, con no más de 15 días de antigüedad al momento de la presentación.</li>
+            <li>Habilitación vigente en la jurisdicción de origen (CABA o PBA) como antecedente.</li>
+            <li>Cumplimiento de las medidas de seguridad exigidas por el Código PBIP, cuando corresponda.</li>
+            <li>Presentación a través del sistema de Trámites a Distancia (TAD).</li>
+          </ol>
+        </div>
       </div>
     </div>
 
@@ -162,23 +172,38 @@
     <ul class="svc-cards">
       <li class="card card--link svc-card">
         <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></span>
-        <h3><a class="stretched-link" href="caba.html">Habilitación en CABA</a></h3>
-        <p>CUNDARI actúa como Director Técnico / Responsable Técnico</p>
+        <h3><a class="stretched-link" href="../organismos/caba.html">Habilitación en CABA</a></h3>
+        <p>Director Técnico / Responsable Técnico</p>
       </li>
       <li class="card card--link svc-card">
         <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"/><circle cx="12" cy="8" r="2"/><path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712"/></svg></span>
-        <h3><a class="stretched-link" href="pba.html">Habilitación en PBA</a></h3>
-        <p>CUNDARI actúa como Jefe de Seguridad</p>
+        <h3><a class="stretched-link" href="../organismos/pba.html">Habilitación en PBA</a></h3>
+        <p>Jefe de Seguridad</p>
       </li>
       <li class="card card--link svc-card">
         <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/><path d="m7.9 7.9 2.7 2.7"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/><path d="m13.4 10.6 2.7-2.7"/><circle cx="7.5" cy="16.5" r=".5" fill="currentColor"/><path d="m7.9 16.1 2.7-2.7"/><circle cx="16.5" cy="16.5" r=".5" fill="currentColor"/><path d="m13.4 13.4 2.7 2.7"/><circle cx="12" cy="12" r="2"/></svg></span>
-        <h3><a class="stretched-link" href="renar.html">Material registrado ante RENAR (ex ANMAC)</a></h3>
-        <p>CUNDARI actúa como Mandatario</p>
+        <h3><a class="stretched-link" href="../organismos/renar.html">Material registrado ante RENAR (ex ANMAC)</a></h3>
+        <p>Mandatario</p>
+      </li>
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+        <h3><a class="stretched-link" href="../organismos/psa.html">Habilitación ante PSA</a></h3>
+        <p>Gestión de la habilitación</p>
       </li>
       <li class="card card--link svc-card">
         <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
-        <h3><a class="stretched-link" href="proteccion-datos.html">Protección de datos personales</a></h3>
-        <p>CUNDARI actúa como Cumplimiento normativo</p>
+        <h3><a class="stretched-link" href="../organismos/proteccion-datos.html">Protección de datos personales</a></h3>
+        <p>Cumplimiento normativo</p>
+      </li>
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
+        <h3><a class="stretched-link" href="../capacitacion.html">Capacitación y cursos</a></h3>
+        <p>Gestión de cursos</p>
+      </li>
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg></span>
+        <h3><a class="stretched-link" href="../cobertura-nacional.html">Cobertura nacional</a></h3>
+        <p>Gestión ante cada jurisdicción</p>
       </li>
     </ul>
   </div>
@@ -224,9 +249,21 @@
           <li><a href="../index.html#servicios">Habilitación de empresas de seguridad</a></li>
           <li><a href="../organismos/renar.html">RENAR (ex ANMAC)</a></li>
           <li><a href="../organismos/pna.html">Habilitación PNA</a></li>
+          <li><a href="../organismos/psa.html">Habilitación PSA</a></li>
           <li><a href="../organismos/proteccion-datos.html">Protección de datos personales</a></li>
+          <li><a href="../capacitacion.html">Capacitación</a></li>
+          <li><a href="../cobertura-nacional.html">Cobertura nacional</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-herramientas">
+        <h2 class="site-footer__title" id="f-herramientas">Herramientas</h2>
+        <ul class="site-footer__list">
+          <li><a href="../diagnostico.html">¿Qué habilitaciones necesito?</a></li>
+          <li><a href="../calendario.html">Calendario de vencimientos</a></li>
+          <li><a href="../aranceles.html#calculadora">Calculadora de aranceles</a></li>
+          <li><a href="../guia-vigilador.html">Guía para postulantes</a></li>
+          <li><a href="../novedades.html#boletin">Boletín mensual</a></li>
           <li><a href="../faq.html">Preguntas frecuentes</a></li>
-          <li><a href="../aranceles.html">Aranceles vigentes</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-legal">
@@ -254,7 +291,7 @@
   </div>
 </footer>
 
-<div class="fab-group is-hidden">
+<aside class="fab-group is-hidden" aria-label="Contacto rápido y preguntas frecuentes">
   <a class="fab fab--whatsapp" href="https://wa.me/5491141416053?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp (se abre en una pestaña nueva)"><svg class="icon icon--solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
   <button class="fab fab--faq" type="button" aria-expanded="false" aria-controls="faq-panel" aria-label="Preguntas frecuentes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></button>
   <div class="faq-panel" id="faq-panel" role="region" aria-labelledby="faq-panel-title" hidden>
@@ -282,7 +319,7 @@
       <a class="text-link" href="https://wa.me/5491141416053?text=Hola%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener">Escribinos<span class="visually-hidden"> por WhatsApp (se abre en una pestaña nueva)</span></a>
     </div>
   </div>
-</div>
+</aside>
 
 <script src="../assets/js/main.js" defer></script>
 </body>
