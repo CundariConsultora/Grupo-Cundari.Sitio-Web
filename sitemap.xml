@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cundari.com.ar/</loc><lastmod>2026-09-21</lastmod><priority>1.0</priority></url>
-  <url><loc>https://cundari.com.ar/quienes-somos.html</loc><lastmod>2026-09-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cundari.com.ar/diagnostico.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://cundari.com.ar/organismos/caba.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://cundari.com.ar/organismos/pba.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://cundari.com.ar/organismos/renar.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://cundari.com.ar/organismos/pna.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
+  <url><loc>https://cundari.com.ar/organismos/psa.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://cundari.com.ar/organismos/proteccion-datos.html</loc><lastmod>2026-09-21</lastmod><priority>0.9</priority></url>
+  <url><loc>https://cundari.com.ar/capacitacion.html</loc><lastmod>2026-09-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cundari.com.ar/cobertura-nacional.html</loc><lastmod>2026-09-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cundari.com.ar/dictamenes-tecnicos.html</loc><lastmod>2026-09-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://cundari.com.ar/calendario.html</loc><lastmod>2026-09-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://cundari.com.ar/aranceles.html</loc><lastmod>2026-09-21</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cundari.com.ar/faq.html</loc><lastmod>2026-09-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cundari.com.ar/guia-vigilador.html</loc><lastmod>2026-09-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://cundari.com.ar/quienes-somos.html</loc><lastmod>2026-09-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://cundari.com.ar/faq.html</loc><lastmod>2026-09-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://cundari.com.ar/novedades.html</loc><lastmod>2026-09-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://cundari.com.ar/privacidad.html</loc><lastmod>2026-09-21</lastmod><priority>0.3</priority></url>
 </urlset>

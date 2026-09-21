@@ -15,24 +15,40 @@ python -m http.server 8001
 
 ```
 Web-Consultora/
-├── index.html               Home
-├── quienes-somos.html
-├── aranceles.html
-├── faq.html
-├── novedades.html
-├── privacidad.html          Política de privacidad (BORRADOR, ver pendientes)
-├── login.html               Portal de clientes (aún no habilitado, noindex)
-├── baja.html                Baja de comunicaciones (noindex)
-├── organismos/              caba, pba, renar, pna, proteccion-datos
+├── index.html                Home
+├── organismos/               caba, pba, renar, pna, psa, proteccion-datos
+├── capacitacion.html         Servicio
+├── cobertura-nacional.html   Servicio: habilitación por provincia
+├── dictamenes-tecnicos.html  Servicio (contenido a completar)
+├── diagnostico.html          Herramienta: ¿Qué habilitaciones necesito?
+├── calendario.html           Herramienta: vencimientos con fuente oficial
+├── aranceles.html            Tablas + calculadora de aranceles
+├── guia-vigilador.html       Guía para postulantes (para compartir)
+├── novedades.html            Novedades + suscripción al boletín
+├── quienes-somos.html · faq.html · privacidad.html (BORRADOR)
+├── login.html                Portal (no habilitado) + vista de ejemplo del semáforo
+├── baja.html                 Baja de comunicaciones (noindex)
+├── feed.xml                  RSS de novedades
 ├── assets/
-│   ├── css/style.css        Tokens + componentes + páginas (una sola hoja)
-│   ├── js/main.js           Navegación, pestañas, formularios, botones flotantes
-│   ├── img/                 Logos, fotos optimizadas (.webp 800/1600), og-cundari.jpg
-│   └── downloads/           Guía PDF de habilitación en CABA
-├── site.webmanifest
-├── sitemap.xml
-└── robots.txt
+│   ├── css/style.css         Tokens + componentes + páginas
+│   ├── js/main.js            Navegación, formularios, pestañas, fechas, compartir
+│   ├── js/diagnostico.js     Lógica del diagnóstico
+│   ├── js/calculadora.js     Lógica de la calculadora
+│   ├── img/                  Logos, fotos (.webp 480/960), og-cundari.jpg
+│   └── downloads/            Guía PDF de CABA, calendario-cundari.ics
+├── site.webmanifest · sitemap.xml · robots.txt
 ```
+
+## Mantenimiento periódico
+
+| Qué | Dónde | Cuándo |
+|---|---|---|
+| Valor de la Unidad Tarifaria | `aranceles.html`: tabla **y** `<option>` de la calculadora | Cada trimestre |
+| Fechas límite nuevas | `calendario.html` (lista de fechas) y `assets/downloads/calendario-cundari.ics` | Cuando un organismo publique un aviso |
+| Sello "Contenido actualizado" | Cabecera de cada página de servicio, FAQ, aranceles, calendario | Al verificar el contenido contra la fuente oficial |
+| Novedades | `novedades.html` **y** `feed.xml` | Con cada novedad |
+
+El calendario calcula solo "Faltan N días" y pasa las fechas vencidas a "Fechas ya cumplidas".
 
 ## Sistema de diseño (resumen)
 
@@ -69,10 +85,17 @@ Contacto y baja se envían por [Web3Forms](https://web3forms.com). La lógica es
 
 ## Pendientes / a confirmar
 
-- [ ] **Testimonios:** los tres actuales son de ejemplo. Reemplazar por comentarios reales, con autorización (en `index.html`, marcados con un comentario).
-- [ ] **Política de privacidad:** es un borrador. Validar con asesoría legal y completar razón social, CUIT y plazo de conservación.
-- [ ] **Aranceles:** falta el valor de la UT de CABA del 3er trimestre 2026.
-- [ ] **Portal de clientes:** hoy muestra un aviso de "todavía no habilitado" y el formulario está desactivado.
+- [ ] **Testimonios:** los tres actuales son de ejemplo. Reemplazar por comentarios reales, con autorización.
+- [ ] **Casos resueltos:** la sección está lista pero comentada en `index.html` (buscar `CASOS RESUELTOS`). Completar con casos reales y descomentar.
+- [ ] **Política de privacidad:** borrador. Validar con asesoría legal; completar razón social, CUIT y plazo de conservación.
+- [ ] **Unidad Tarifaria CABA del 3er trimestre 2026:** falta el valor (tabla y calculadora).
+- [ ] **Dictámenes técnicos:** falta toda la descripción del servicio (hoy muestra un aviso).
+- [ ] **PSA:** requisitos detallados para personas físicas y jurídicas (hoy remite a la página oficial).
+- [ ] **Capacitación:** modalidad, sedes y aranceles de los cursos.
+- [ ] **Cobertura nacional:** organismo de control y requisitos de las 22 provincias marcadas "A confirmar". El brief menciona 26 jurisdicciones; el país tiene 24 (23 provincias + CABA): confirmar qué incluye ese número.
+- [ ] **Boletín mensual:** las suscripciones llegan por mail vía Web3Forms. Hay que armar la lista y enviar el boletín (por ejemplo, con Mailchimp o Brevo).
+- [ ] **Semáforo del portal:** hoy es una vista de ejemplo. Para datos reales hace falta un backend con autenticación.
+- [ ] **Dominio:** no hay archivo `CNAME`; el canonical y el sitemap apuntan a `cundari.com.ar`.
 
 ## Publicar (GitHub Pages)
 
