@@ -1,69 +1,208 @@
-// Header: se oculta al scrollear hacia abajo, reaparece apenas se sube
-(function(){
-  var header = document.querySelector('header');
-  if (!header) return;
-  var lastScroll = window.pageYOffset;
-  window.addEventListener('scroll', function(){
-    var current = window.pageYOffset;
-    if (current <= 0) {
-      header.classList.remove('header-hidden');
-    } else if (current > lastScroll && current > 80) {
-      header.classList.add('header-hidden');
-    } else if (current < lastScroll) {
-      header.classList.remove('header-hidden');
-    }
-    lastScroll = current;
-  }, { passive: true });
-})();
+/* CUNDARI — comportamiento del sitio. Sin dependencias. */
+(function () {
+  'use strict';
 
-// Menú mobile: hamburguesa + tap-to-open en el submenú de Organismos
-(function(){
-  var toggle = document.getElementById('navToggle');
-  var links = document.querySelector('.nav-links');
-  if (toggle && links) {
-    toggle.addEventListener('click', function(){
-      var open = links.classList.toggle('open');
-      toggle.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var desktop = window.matchMedia('(min-width: 900px)');
+
+  /* ---------------------------------------------------------------------
+     Navegación: menú mobile + submenús (patrón "disclosure")
+     --------------------------------------------------------------------- */
+  var menuButton = document.querySelector('.menu-button');
+  var nav = document.getElementById('site-nav');
+  var toggles = document.querySelectorAll('.site-nav__toggle');
+
+  function setMenu(open) {
+    if (!menuButton || !nav) return;
+    nav.classList.toggle('is-open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+
+  function closeSubmenus(except) {
+    toggles.forEach(function (t) {
+      if (t !== except) t.setAttribute('aria-expanded', 'false');
     });
   }
-  document.querySelectorAll('.has-dropdown > a').forEach(function(trigger){
-    trigger.addEventListener('click', function(e){
-      if (window.innerWidth > 1180) return;
-      var parent = trigger.parentElement;
-      if (!parent.classList.contains('dropdown-open')) {
-        e.preventDefault();
-        document.querySelectorAll('.has-dropdown.dropdown-open').forEach(function(el){ el.classList.remove('dropdown-open'); });
-        parent.classList.add('dropdown-open');
-      }
-    });
-  });
-})();
 
-// Asistente flotante de preguntas frecuentes
-(function(){
-  var fabButton = document.getElementById('faqFabButton');
-  var panel = document.getElementById('faqPanel');
-  if (!fabButton || !panel) return;
-  fabButton.addEventListener('click', function(){
-    var open = panel.classList.toggle('open');
-    fabButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (menuButton && nav) {
+    menuButton.addEventListener('click', function () {
+      setMenu(menuButton.getAttribute('aria-expanded') !== 'true');
+    });
+  }
+
+  toggles.forEach(function (toggle) {
+    toggle.addEventListener('click', function () {
+      var open = toggle.getAttribute('aria-expanded') !== 'true';
+      // En escritorio solo un submenú abierto a la vez; en mobile funcionan como acordeón
+      if (desktop.matches) closeSubmenus(toggle);
+      toggle.setAttribute('aria-expanded', String(open));
+    });
   });
-  document.querySelectorAll('#faqPanelList button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var answer = btn.nextElementSibling;
-      var wasOpen = answer.classList.contains('open');
-      document.querySelectorAll('.faq-panel-answer.open').forEach(function(a){ a.classList.remove('open'); });
-      if (!wasOpen) {
-        answer.textContent = btn.getAttribute('data-a');
-        answer.classList.add('open');
+
+  // En mobile, el grupo de la página actual arranca abierto
+  if (!desktop.matches) {
+    var current = document.querySelector('.site-nav__toggle.is-current');
+    if (current) current.setAttribute('aria-expanded', 'true');
+  }
+  desktop.addEventListener('change', function () { closeSubmenus(); setMenu(false); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var open = document.querySelector('.site-nav__toggle[aria-expanded="true"]');
+    if (open && desktop.matches) { open.setAttribute('aria-expanded', 'false'); open.focus(); return; }
+    if (menuButton && menuButton.getAttribute('aria-expanded') === 'true') { setMenu(false); menuButton.focus(); }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (desktop.matches && !e.target.closest('.site-nav__list')) closeSubmenus();
+  });
+
+  // Al salir con Tab de un submenú de escritorio, se cierra
+  document.querySelectorAll('.site-nav__list > li').forEach(function (item) {
+    item.addEventListener('focusout', function (e) {
+      if (desktop.matches && !item.contains(e.relatedTarget)) {
+        var t = item.querySelector('.site-nav__toggle');
+        if (t) t.setAttribute('aria-expanded', 'false');
       }
     });
   });
-  document.addEventListener('click', function(e){
-    if (!panel.contains(e.target) && e.target !== fabButton && panel.classList.contains('open')) {
-      panel.classList.remove('open');
-      fabButton.setAttribute('aria-expanded', 'false');
+
+  // Tocar un link de ancla en el menú mobile cierra el panel
+  if (nav) {
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a') && !desktop.matches) setMenu(false);
+    });
+  }
+
+  /* ---------------------------------------------------------------------
+     Botones flotantes: aparecen al pasar la primera pantalla, para no
+     tapar el título ni los botones del encabezado
+     --------------------------------------------------------------------- */
+  var fabs = document.querySelector('.fab-group');
+  if (fabs) {
+    var updateFabs = function () {
+      var panelOpen = fabs.querySelector('.faq-panel:not([hidden])');
+      fabs.classList.toggle('is-hidden', window.scrollY < window.innerHeight * 0.6 && !panelOpen);
+    };
+    updateFabs();
+    window.addEventListener('scroll', updateFabs, { passive: true });
+  }
+
+  /* ---------------------------------------------------------------------
+     Panel flotante de preguntas frecuentes
+     --------------------------------------------------------------------- */
+  var faqButton = document.querySelector('.fab--faq');
+  var faqPanel = document.getElementById('faq-panel');
+  if (faqButton && faqPanel) {
+    var setPanel = function (open) {
+      faqPanel.hidden = !open;
+      faqButton.setAttribute('aria-expanded', String(open));
+    };
+    faqButton.addEventListener('click', function () { setPanel(faqPanel.hidden); });
+    document.addEventListener('click', function (e) {
+      if (!faqPanel.hidden && !faqPanel.contains(e.target) && !faqButton.contains(e.target)) setPanel(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !faqPanel.hidden) { setPanel(false); faqButton.focus(); }
+    });
+  }
+
+  /* ---------------------------------------------------------------------
+     Pestañas (FAQ por jurisdicción) — patrón ARIA tabs
+     --------------------------------------------------------------------- */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
     }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab, false); });
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') next = tabs[0];
+        if (e.key === 'End') next = tabs[tabs.length - 1];
+        if (next) { e.preventDefault(); select(next, true); }
+      });
+    });
+    // Sin JS todos los paneles quedan visibles; con JS se muestra uno.
+    // Permite enlazar directo a una pestaña: faq.html#faq-pba
+    var fromHash = location.hash && list.querySelector('[aria-controls="' + location.hash.slice(1) + '"]');
+    list.hidden = false;
+    select(fromHash || tabs[0], false);
+    window.addEventListener('hashchange', function () {
+      var t = list.querySelector('[aria-controls="' + location.hash.slice(1) + '"]');
+      if (t) select(t, false);
+    });
+  });
+
+  /* ---------------------------------------------------------------------
+     Formularios (Web3Forms)
+     --------------------------------------------------------------------- */
+  document.querySelectorAll('form[data-web3forms]').forEach(function (form) {
+    var status = form.querySelector('.form-status');
+    var button = form.querySelector('button[type="submit"]');
+    var idle = button.textContent;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+
+      button.disabled = true;
+      button.textContent = button.getAttribute('data-sending') || 'Enviando…';
+      status.textContent = '';
+      status.className = 'form-status';
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      })
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          if (!data.success) throw new Error(data.message || 'Error');
+          form.reset();
+          status.classList.add('is-success');
+          status.textContent = form.getAttribute('data-success');
+        })
+        .catch(function () {
+          status.classList.add('is-error');
+          status.textContent = form.getAttribute('data-error');
+        })
+        .finally(function () {
+          button.disabled = false;
+          button.textContent = idle;
+        });
+    });
+  });
+
+  // Trámite precargado cuando se llega desde una página de organismo (?tramite=pna#contacto)
+  var tramite = document.getElementById('contact-tramite');
+  if (tramite) {
+    var match = location.search.match(/[?&]tramite=([a-z-]+)/);
+    if (match) {
+      var option = tramite.querySelector('option[data-key="' + match[1] + '"]');
+      if (option) tramite.value = option.value;
+    }
+  }
+
+  /* ---------------------------------------------------------------------
+     Mostrar / ocultar contraseña
+     --------------------------------------------------------------------- */
+  document.querySelectorAll('.password-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var input = document.getElementById(btn.getAttribute('aria-controls'));
+      var show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      btn.setAttribute('aria-pressed', String(show));
+      btn.setAttribute('aria-label', show ? 'Ocultar contraseña' : 'Mostrar contraseña');
+    });
   });
 })();
