@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Novedades de CUNDARI Consultoría &amp; Gestión</title>
+  <link>https://cundari.com.ar/novedades.html</link>
+  <atom:link href="https://cundari.com.ar/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Normativa, guías y novedades del sector de la seguridad privada en Argentina.</description>
+  <language>es-AR</language>
+  <item>
+    <title>Nuevas herramientas para agilizar el alta de vigiladores sin arma en CABA</title>
+    <link>https://cundari.com.ar/novedades.html#n1</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n1</guid>
+    <category>CABA · Normativa</category>
+    <description>La Dirección General de Seguridad Privada y Custodia de Bienes (DGSPCB) incorporó, mediante las Disposiciones N° 137/2026 y 142/2026, el Programa SecundarT —que permite habilitar a mayores de 25 años sin secundario completo si están inscriptos en el programa de terminalidad educativa de la Ciudad— y el Alta Temprana Web, un circuito digital para acelerar la inscripción de vigiladores sin arma.</description>
+  </item>
+  <item>
+    <title>RENAR elimina la renovación periódica de la CLU para fuerzas en actividad</title>
+    <link>https://cundari.com.ar/novedades.html#n2</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n2</guid>
+    <category>RENAR</category>
+    <description>El Registro Nacional de Armas digitalizó el trámite de la Credencial de Legítimo Usuario a través de la plataforma MiRENAR y eliminó la obligación de renovación periódica para el personal de fuerzas de seguridad, fuerzas armadas y servicio penitenciario en actividad.</description>
+  </item>
+  <item>
+    <title>Actualización de tasas para empresas de seguridad privada en la Provincia</title>
+    <link>https://cundari.com.ar/novedades.html#n3</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n3</guid>
+    <category>PBA · Tasas</category>
+    <description>La Dirección Provincial para la Gestión de la Seguridad Privada actualizó, mediante la Resolución RS-2025-16413691, el régimen de tasas aplicable a la habilitación de nuevas prestadoras y a los trámites administrativos habituales (altas y bajas de personal, registro de móviles, credenciales, objetivos, homologaciones, re-inscripciones y renovaciones).</description>
+  </item>
+  <item>
+    <title>¿Qué es el CLU y quién debe tramitarlo?</title>
+    <link>https://cundari.com.ar/novedades.html#n4</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n4</guid>
+    <category>Guía</category>
+    <description>El Certificado de Legítimo Usuario (CLU) habilita el uso de armas de fuego para tareas de seguridad privada. Te contamos quién debe tramitarlo ante RENAR y qué documentación se necesita.</description>
+  </item>
+  <item>
+    <title>Renovar a tiempo: por qué es clave para tu empresa</title>
+    <link>https://cundari.com.ar/novedades.html#n5</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n5</guid>
+    <category>Normativa</category>
+    <description>Una habilitación vencida puede implicar la suspensión de la actividad. Conocé con cuánta anticipación conviene iniciar cada renovación ante el organismo de control correspondiente.</description>
+  </item>
+  <item>
+    <title>Seguridad física vs. electrónica: requisitos ante los organismos de control</title>
+    <link>https://cundari.com.ar/novedades.html#n6</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n6</guid>
+    <category>Guía</category>
+    <description>Cada modalidad tiene requisitos propios ante CABA, PBA y los organismos nacionales. Te explicamos las diferencias principales para que sepas qué corresponde a tu empresa.</description>
+  </item>
+  <item>
+    <title>¿Tu empresa está alcanzada por la Ley 25.326?</title>
+    <link>https://cundari.com.ar/novedades.html#n7</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n7</guid>
+    <category>Protección de datos</category>
+    <description>Si tratás legajos de personal, datos de clientes o imágenes de videovigilancia, en general estás alcanzado por la Ley Nacional de Protección de Datos Personales y debés inscribirte ante la AAIP.</description>
+  </item>
+</channel>
+</rss>
