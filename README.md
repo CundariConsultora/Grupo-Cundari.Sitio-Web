@@ -1,76 +1,79 @@
 # Web-Consultora — CUNDARI Consultoría & Gestión
 
-Landing page de **CUNDARI Consultoría & Gestión**, especialistas en asesoramiento y gestión de seguridad privada en Argentina.
+Sitio institucional de **CUNDARI Consultoría & Gestión**, especialistas en habilitaciones y trámites de seguridad privada en Argentina.
 
-## Estructura del proyecto
-
-```
-Web-Consultora/
-├── index.html              # Página principal
-├── assets/
-│   ├── css/
-│   │   └── style.css       # Estilos del sitio
-│   └── img/
-│       ├── logo-completo.png          # Isotipo + "CUNDARI" + leyenda
-│       ├── isotipo.png                # Solo el isotipo (C+G)
-│       ├── logo-leyenda-completa.png  # Isotipo + CUNDARI apilado (usado en el footer)
-│       ├── leyenda.png                # Solo el texto "Consultoría & Gestión"
-│       └── leyenda-alt.png            # Variante de la leyenda
-└── README.md
-```
+HTML + CSS estático, sin frameworks ni build step. Se publica tal cual en GitHub Pages.
 
 ## Cómo verlo localmente
 
-No requiere instalación ni build. Alcanza con abrir `index.html` en el navegador, o levantar un servidor simple:
-
 ```bash
-python3 -m http.server 8000
-# luego abrir http://localhost:8000
+python -m http.server 8001
+# abrir http://localhost:8001
 ```
 
-## Stack
+## Estructura
 
-- HTML5 + CSS3 (sin frameworks ni dependencias de build)
-- [Font Awesome 6](https://fontawesome.com/) vía CDN (íconos)
-- Google Fonts: **Poppins** (títulos y marca) e **Inter** (texto de lectura)
+```
+Web-Consultora/
+├── index.html               Home
+├── quienes-somos.html
+├── aranceles.html
+├── faq.html
+├── novedades.html
+├── privacidad.html          Política de privacidad (BORRADOR, ver pendientes)
+├── login.html               Portal de clientes (aún no habilitado, noindex)
+├── baja.html                Baja de comunicaciones (noindex)
+├── organismos/              caba, pba, renar, pna, proteccion-datos
+├── assets/
+│   ├── css/style.css        Tokens + componentes + páginas (una sola hoja)
+│   ├── js/main.js           Navegación, pestañas, formularios, botones flotantes
+│   ├── img/                 Logos, fotos optimizadas (.webp 800/1600), og-cundari.jpg
+│   └── downloads/           Guía PDF de habilitación en CABA
+├── site.webmanifest
+├── sitemap.xml
+└── robots.txt
+```
 
-## Paleta de colores (extraída del logo real)
+## Sistema de diseño (resumen)
 
-| Color | Hex | Uso |
+Todo está definido como variables al inicio de `assets/css/style.css`.
+
+| Token | Valor | Uso |
 |---|---|---|
-| Índigo (primary-dark) | `#282276` | Header oscuro, footer, degradados |
-| Celeste (primary) | `#0093D9` | Acentos, degradados, hover |
-| Dorado (accent) | `#E8A33D` | Botones CTA, complementario del azul |
-| Negro cálido (text-primary) | `#1F1A17` | Texto principal |
+| `--indigo` | `#282276` | Color principal: títulos, fondos de encabezado |
+| `--indigo-deep` | `#1B1852` | Footer |
+| `--celeste` | `#0093D9` | Íconos, bordes, foco. **No** para texto chico (no llega a 4,5:1) |
+| `--link` | `#0072A8` | Celeste oscurecido para links de texto (5,3:1) |
+| `--gold` | `#E8A33D` | **Solo** el botón primario (CTA) |
+| `--ink` | `#1F1A17` | Texto principal |
 
-## Pendientes / a personalizar
+- **Tipografía:** solo Poppins (400/500/600), escala de 7 pasos (`--fs-xs` a `--fs-2xl`).
+- **Espaciado:** escala de 4px (`--sp-1` a `--sp-9`). **Radios:** 4 / 8 / 12px. **Sombras:** 3 niveles.
+- **Breakpoints:** 600 / 900 / 1200px, mobile-first.
+- **Botones:** `.btn` + `--primary` (dorado), `--secondary` (índigo), `--tertiary` (contorno), `--on-dark`.
+- **Accesibilidad:** todos los pares de color cumplen WCAG 2.1 AA; foco visible en todo; respeta `prefers-reduced-motion`.
 
-- [ ] Reemplazar el email y teléfono de contacto (actualmente son placeholders: `info@cundari.com.ar`, `+54 11 0000-0000`)
-- [ ] Conectar los botones de CTA a un formulario real o a WhatsApp/mailto
-- [ ] Revisar textos de los testimonios (son de ejemplo)
-- [ ] Agregar dominio propio y favicon
+## Editar header o footer
 
-## Publicar en GitHub
+El header y el footer están repetidos, idénticos, en las 13 páginas (no hay includes sin build step). Si cambiás uno, replicá el cambio en todas. En las páginas de `organismos/` las rutas llevan el prefijo `../`.
 
-Desde esta misma carpeta:
+## Íconos
 
-```bash
-git init
-git add .
-git commit -m "Primera versión de la landing de CUNDARI"
-git branch -M main
-git remote add origin https://github.com/<tu-usuario>/Web-Consultora.git
-git push -u origin main
-```
+SVG embebidos en el HTML (sin Font Awesome):
+- [Lucide](https://lucide.dev) — licencia ISC.
+- [Simple Icons](https://simpleicons.org) (logo de WhatsApp) — CC0.
 
-(Si el repositorio en GitHub todavía no existe, crealo primero desde github.com → **New repository** → nombre `Web-Consultora`, sin agregar README/gitignore desde la web para evitar conflictos con el push inicial.)
+## Formularios
 
-## Publicar el sitio (GitHub Pages, gratis)
+Contacto y baja se envían por [Web3Forms](https://web3forms.com). La lógica está en `main.js` (formularios con el atributo `data-web3forms`). El formulario de contacto acepta `?tramite=caba|pba|renar|pna|proteccion-datos|capacitacion` para preseleccionar el trámite.
 
-1. En el repo de GitHub, andá a **Settings → Pages**.
-2. En "Source" elegí la rama `main` y la carpeta `/ (root)`.
-3. Guardá. En un par de minutos el sitio queda publicado en `https://<tu-usuario>.github.io/Web-Consultora/`.
+## Pendientes / a confirmar
 
-## Editar en Antigravity
+- [ ] **Testimonios:** los tres actuales son de ejemplo. Reemplazar por comentarios reales, con autorización (en `index.html`, marcados con un comentario).
+- [ ] **Política de privacidad:** es un borrador. Validar con asesoría legal y completar razón social, CUIT y plazo de conservación.
+- [ ] **Aranceles:** falta el valor de la UT de CABA del 3er trimestre 2026.
+- [ ] **Portal de clientes:** hoy muestra un aviso de "todavía no habilitado" y el formulario está desactivado.
 
-Una vez clonado el repo, abrilo directamente como carpeta de proyecto en Antigravity. Al ser HTML/CSS plano sin build, los cambios se ven recargando el navegador — no hace falta ningún paso de compilación.
+## Publicar (GitHub Pages)
+
+Settings → Pages → rama `main`, carpeta `/ (root)`.
