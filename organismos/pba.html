@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/css/style.css">
-<link rel="preload" as="image" href="../assets/img/organismos/pba-800.webp" imagesrcset="../assets/img/organismos/pba-800.webp 800w, ../assets/img/organismos/pba-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 900px)" imagesrcset="../assets/img/organismos/pba-960.webp 960w, ../assets/img/organismos/pba-480.webp 480w" imagesizes="(min-width: 1200px) 460px, 40vw" fetchpriority="high">
 </head>
 <body>
 
@@ -78,47 +78,57 @@
 
 <main id="contenido">
 
-<section class="page-header page-header--photo on-dark">
-  <picture class="page-header__photo"><img src="../assets/img/organismos/pba-1600.webp" srcset="../assets/img/organismos/pba-800.webp 800w, ../assets/img/organismos/pba-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="600" fetchpriority="high"></picture>
-  <div class="container page-header__inner">
-    <nav aria-label="Ruta de navegación"><ol class="breadcrumb"><li><a href="../index.html">Inicio</a></li><li><a href="../index.html#organismos">Organismos</a></li><li aria-current="page">PBA</li></ol></nav>
-    <h1>Habilitación ante la Provincia de Buenos Aires</h1>
-    <p>Gestión integral ante la Dirección Provincial para la Gestión de la Seguridad Privada, del Ministerio de Seguridad de la Provincia de Buenos Aires.</p>
+<section class="svc-hero on-dark" aria-labelledby="svc-title">
+  <div class="container svc-hero__grid">
+    <div>
+      <nav aria-label="Ruta de navegación"><ol class="breadcrumb"><li><a href="../index.html">Inicio</a></li><li><a href="../index.html#servicios">Servicios</a></li><li aria-current="page">PBA</li></ol></nav>
+      <h1 id="svc-title">Habilitación ante la Provincia de Buenos Aires</h1>
+      <p class="svc-hero__lead">Gestión integral ante la Dirección Provincial para la Gestión de la Seguridad Privada, del Ministerio de Seguridad de la Provincia de Buenos Aires.</p>
+      <dl class="svc-facts">
+        <div><dt>CUNDARI actúa como</dt><dd>Jefe de Seguridad</dd></div>
+        <div><dt>Marco normativo</dt><dd>Ley 12.297</dd></div>
+      </dl>
+      <div class="svc-hero__actions">
+        <a class="btn btn--primary" href="../index.html?tramite=pba#contacto">Solicitar asesoramiento</a>
+        <a class="btn btn--on-dark" href="#requisitos">Ver requisitos</a>
+      </div>
+    </div>
+    <picture class="svc-hero__photo">
+      <source media="(min-width: 900px)" srcset="../assets/img/organismos/pba-960.webp 960w, ../assets/img/organismos/pba-480.webp 480w" sizes="(min-width: 1200px) 460px, 40vw">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="960" height="720" fetchpriority="high">
+    </picture>
   </div>
 </section>
 
 <section class="section">
   <div class="container org">
     <div class="org__main">
-      <h2>¿Qué es la Dirección Provincial para la Gestión de la Seguridad Privada?</h2>
-      <p>Es el organismo del Ministerio de Seguridad de la Provincia de Buenos Aires que organiza y controla la aplicación de los trámites administrativos previstos por la Ley 12.297 para habilitar a los prestadores de servicios de seguridad privada y vigiladores que operan en territorio bonaerense. Toda empresa que preste servicios en la Provincia debe contar con esta habilitación, independientemente de la que posea en otra jurisdicción.</p>
+      <div class="prose">
+        <h2>¿Qué es la Dirección Provincial para la Gestión de la Seguridad Privada?</h2>
+        <p>Es el organismo del Ministerio de Seguridad de la Provincia de Buenos Aires que organiza y controla la aplicación de los trámites administrativos previstos por la Ley 12.297 para habilitar a los prestadores de servicios de seguridad privada y vigiladores que operan en territorio bonaerense. Toda empresa que preste servicios en la Provincia debe contar con esta habilitación, independientemente de la que posea en otra jurisdicción.</p>
+      </div>
 
       <h2>Qué gestionamos para vos</h2>
-      <ul class="check-list">
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Habilitación inicial de empresas de seguridad privada en jurisdicción provincial.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Renovación de habilitaciones y actualización de datos societarios.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Habilitación del Jefe de Seguridad y del personal a cargo.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Gestión de la póliza de seguro de Responsabilidad Civil exigida por la normativa.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Presentaciones ante la sede central en La Plata y delegaciones del interior.</span></li>
+      <ul class="svc-list">
+          <li>Habilitación inicial de empresas de seguridad privada en jurisdicción provincial.</li>
+          <li>Renovación de habilitaciones y actualización de datos societarios.</li>
+          <li>Habilitación del Jefe de Seguridad y del personal a cargo.</li>
+          <li>Gestión de la póliza de seguro de Responsabilidad Civil exigida por la normativa.</li>
+          <li>Presentaciones ante la sede central en La Plata y delegaciones del interior.</li>
       </ul>
 
-      <h2>Requisitos generales</h2>
-      <ul class="check-list">
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Nota de solicitud dirigida al Director Provincial, con los datos de la empresa y su sede dentro del territorio provincial.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Datos personales completos del Jefe de Seguridad propuesto y de los socios o integrantes de la empresa.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Certificado de antecedentes penales de los socios y del Jefe de Seguridad.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Constancia de inscripción en ARCA (ex AFIP) que acredite IVA, Ganancias y el Registro Nacional de la Seguridad Social como empleador.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Seguro de Responsabilidad Civil vigente, por los montos mínimos que fija la normativa.</span></li>
-          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg><span>Firma del Jefe de Seguridad y de los socios en la presentación.</span></li>
-      </ul>
-
-      <h2>Otros organismos</h2>
-      <nav class="related" aria-label="Otros organismos">
-          <a href="caba.html">CABA</a>
-          <a href="renar.html">RENAR (ex ANMAC)</a>
-          <a href="pna.html">PNA</a>
-          <a href="proteccion-datos.html">Protección de Datos</a>
-      </nav>
+      <div class="req-panel" id="requisitos">
+        <h2>Requisitos generales</h2>
+        <p class="req-panel__intro">Condiciones y documentación que exige el organismo.</p>
+        <ol class="req-list">
+          <li>Nota de solicitud dirigida al Director Provincial, con los datos de la empresa y su sede dentro del territorio provincial.</li>
+          <li>Datos personales completos del Jefe de Seguridad propuesto y de los socios o integrantes de la empresa.</li>
+          <li>Certificado de antecedentes penales de los socios y del Jefe de Seguridad.</li>
+          <li>Constancia de inscripción en ARCA (ex AFIP) que acredite IVA, Ganancias y el Registro Nacional de la Seguridad Social como empleador.</li>
+          <li>Seguro de Responsabilidad Civil vigente, por los montos mínimos que fija la normativa.</li>
+          <li>Firma del Jefe de Seguridad y de los socios en la presentación.</li>
+        </ol>
+      </div>
     </div>
 
     <aside class="org__aside" aria-label="Datos útiles y contacto">
@@ -141,6 +151,51 @@
         <a class="btn btn--primary btn--block" href="../index.html?tramite=pba#contacto">Solicitar asesoramiento</a>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="otros-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="otros-title">Otros servicios</h2>
+      <p>Conocemos en profundidad los requisitos y la normativa de cada jurisdicción y organismo de control.</p>
+    </div>
+    <ul class="svc-cards">
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></span>
+        <h3><a class="stretched-link" href="caba.html">Habilitación en CABA</a></h3>
+        <p>CUNDARI actúa como Director Técnico / Responsable Técnico</p>
+      </li>
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/><path d="m7.9 7.9 2.7 2.7"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/><path d="m13.4 10.6 2.7-2.7"/><circle cx="7.5" cy="16.5" r=".5" fill="currentColor"/><path d="m7.9 16.1 2.7-2.7"/><circle cx="16.5" cy="16.5" r=".5" fill="currentColor"/><path d="m13.4 13.4 2.7 2.7"/><circle cx="12" cy="12" r="2"/></svg></span>
+        <h3><a class="stretched-link" href="renar.html">Material registrado ante RENAR (ex ANMAC)</a></h3>
+        <p>CUNDARI actúa como Mandatario</p>
+      </li>
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6v16"/><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1"/><path d="M9 11h6"/><circle cx="12" cy="4" r="2"/></svg></span>
+        <h3><a class="stretched-link" href="pna.html">Habilitación ante PNA</a></h3>
+        <p>CUNDARI actúa como Director Técnico</p>
+      </li>
+      <li class="card card--link svc-card">
+        <span class="svc-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <h3><a class="stretched-link" href="proteccion-datos.html">Protección de datos personales</a></h3>
+        <p>CUNDARI actúa como Cumplimiento normativo</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band on-dark">
+      <div>
+        <h2>¿Tenés dudas sobre tu caso?</h2>
+        <p>Contanos tu situación y te asesoramos sobre los requisitos, la normativa y los pasos a seguir.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary" href="../index.html?tramite=pba#contacto">Solicitar asesoramiento</a>
+      </div>
+    </div>
   </div>
 </section>
 

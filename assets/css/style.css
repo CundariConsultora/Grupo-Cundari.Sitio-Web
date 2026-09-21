@@ -302,13 +302,6 @@ address { font-style: normal; }
 .page-header__inner { position: relative; padding-block: var(--sp-7) var(--sp-7); }
 .page-header h1 { color: #fff; font-size: var(--fs-2xl); max-width: 22ch; margin-bottom: var(--sp-3); }
 .page-header p { color: var(--on-dark-muted); max-width: 60ch; font-size: var(--fs-md); line-height: var(--lh-snug); }
-.page-header--photo .page-header__inner { padding-block: var(--sp-9) var(--sp-7); }
-.page-header__photo { position: absolute; inset: 0; z-index: -1; }
-.page-header__photo img { width: 100%; height: 100%; object-fit: cover; }
-.page-header--photo::after {
-  content: ''; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(27, 24, 82, .55) 0%, rgba(27, 24, 82, .92) 100%);
-}
 
 .breadcrumb { display: flex; flex-wrap: wrap; gap: var(--sp-2); font-size: var(--fs-xs); margin-bottom: var(--sp-4); color: var(--on-dark-muted); }
 .breadcrumb li + li::before { content: '/'; margin-right: var(--sp-2); opacity: .6; }
@@ -415,11 +408,6 @@ select.input {
 .tab[aria-selected="true"] { color: var(--indigo); border-bottom-color: var(--celeste); font-weight: 600; }
 .tab-panel:focus-visible { outline-offset: 8px; }
 .quotes:focus-visible { outline-offset: 4px; }
-
-/* 4.11 Lista con íconos ------------------------------------------------- */
-.check-list { display: grid; gap: var(--sp-3); }
-.check-list li { display: flex; gap: var(--sp-3); color: var(--text-secondary); }
-.check-list .icon { color: var(--celeste); margin-top: .2em; }
 
 /* 4.12 Banda de cierre con CTA ----------------------------------------- */
 .cta-band {
@@ -655,11 +643,62 @@ select.input {
 .person h3 { font-size: var(--fs-base); }
 .person p { font-size: var(--fs-sm); color: var(--text-muted); }
 
-/* 5.9 Páginas de organismo --------------------------------------------- */
+/* 5.9 Páginas de servicio (organismos) -------------------------------- */
+.svc-hero { background: var(--indigo); color: var(--on-dark); }
+.svc-hero__grid { display: grid; gap: var(--sp-7); padding-block: var(--sp-6) var(--sp-7); align-items: center; }
+.svc-hero h1 { color: #fff; font-size: var(--fs-2xl); max-width: 18ch; margin-bottom: var(--sp-4); }
+.svc-hero__lead { color: var(--on-dark-muted); font-size: var(--fs-md); line-height: 1.5; max-width: 52ch; }
+.svc-facts {
+  display: grid; gap: var(--sp-4); margin-block: var(--sp-6);
+  padding-block: var(--sp-4); border-block: 1px solid var(--on-dark-line);
+}
+.svc-facts dt { font-size: var(--fs-xs); color: var(--on-dark-muted); }
+.svc-facts dd { color: #fff; font-weight: 500; }
+.svc-hero__actions { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+.svc-hero__photo { display: none; }
+@media (min-width: 600px) { .svc-facts { grid-template-columns: repeat(2, minmax(0, max-content)); gap: var(--sp-4) var(--sp-7); } }
+@media (max-width: 599px) { .svc-hero__actions .btn { flex: 1 1 100%; } }
+@media (min-width: 900px) {
+  .svc-hero__grid { grid-template-columns: 7fr 5fr; gap: var(--sp-8); padding-block: var(--sp-8); }
+  .svc-hero__photo { display: block; }
+  .svc-hero__photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-lg); }
+}
+
 .org { display: grid; gap: var(--sp-7); }
+.org__main { min-width: 0; }
 .org__main h2 { font-size: var(--fs-lg); margin: var(--sp-7) 0 var(--sp-4); }
-.org__main h2:first-child { margin-top: 0; }
-.org__main > p { color: var(--text-secondary); max-width: var(--measure); }
+.org__main .prose h2 { margin-top: 0; }
+.org__main .prose p { color: var(--text-secondary); }
+
+/* Lo que hace CUNDARI: filas con filete, como el registro de la home */
+.svc-list { display: grid; column-gap: var(--sp-6); border-top: 2px solid var(--indigo); }
+.svc-list li {
+  position: relative; padding: var(--sp-4) 0 var(--sp-4) var(--sp-5);
+  border-bottom: 1px solid var(--line); color: var(--text); font-size: var(--fs-sm);
+}
+.svc-list li::before {
+  content: ''; position: absolute; left: 0; top: calc(var(--sp-4) + .6em);
+  width: 10px; height: 2px; background: var(--celeste);
+}
+@media (min-width: 600px) { .svc-list { grid-template-columns: 1fr 1fr; } }
+
+/* Lo que aporta el cliente: checklist numerada con casillas vacías */
+.req-panel { margin-top: var(--sp-7); padding: var(--sp-5); background: var(--surface-alt); border-radius: var(--r-lg); }
+.req-panel h2 { margin: 0 0 var(--sp-1); }
+.req-panel__intro { color: var(--text-muted); font-size: var(--fs-sm); margin-bottom: var(--sp-5); }
+.req-list { display: grid; gap: var(--sp-3); counter-reset: req; }
+.req-list li {
+  counter-increment: req; display: grid; grid-template-columns: 32px 1fr; gap: var(--sp-4); align-items: start;
+  padding: var(--sp-4); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md);
+  font-size: var(--fs-sm); color: var(--text);
+}
+.req-list li::before {
+  content: counter(req); display: grid; place-items: center; width: 32px; height: 32px;
+  border: 1.5px solid var(--line-strong); border-radius: var(--r-sm);
+  font-weight: 600; font-size: var(--fs-xs); color: var(--indigo);
+}
+@media (min-width: 600px) { .req-panel { padding: var(--sp-6); } }
+
 .org__aside { display: grid; gap: var(--sp-5); align-content: start; }
 .facts-card h2 { font-size: var(--fs-md); margin-bottom: var(--sp-4); }
 .facts-card dt { font-size: var(--fs-xs); color: var(--text-muted); margin-bottom: var(--sp-1); }
@@ -672,17 +711,27 @@ select.input {
 .download .icon { color: var(--celeste); width: 28px; height: 28px; }
 .download h2 { font-size: var(--fs-base); margin-bottom: var(--sp-1); }
 .download p { font-size: var(--fs-sm); color: var(--text-secondary); margin-bottom: var(--sp-2); }
-.related { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
-.related a {
-  display: inline-flex; align-items: center; min-height: 40px; padding: var(--sp-2) var(--sp-4);
-  border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface);
-  font-size: var(--fs-sm); font-weight: 500; color: var(--indigo); text-decoration: none;
-}
-.related a:hover { border-color: var(--celeste); background: var(--surface-alt); }
 @media (min-width: 900px) {
   .org { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: var(--sp-8); }
   .org__aside { position: sticky; top: calc(var(--header-h) + var(--sp-5)); }
 }
+
+.svc-cards { display: grid; gap: var(--sp-4); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.svc-card { display: grid; gap: var(--sp-2); align-content: start; }
+.svc-card__icon {
+  display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: var(--sp-2);
+  border-radius: var(--r-md); background: var(--surface-alt); color: var(--celeste);
+}
+.svc-card h3 { font-size: var(--fs-base); margin: 0; }
+.svc-card h3 a { color: var(--indigo); }
+.svc-card:hover h3 a { text-decoration: underline; text-decoration-color: var(--celeste); }
+.svc-card p { font-size: var(--fs-xs); color: var(--text-muted); }
+@media (max-width: 599px) {
+  .svc-card { grid-template-columns: 44px 1fr; column-gap: var(--sp-4); padding: var(--sp-4); }
+  .svc-card__icon { grid-row: span 2; margin: 0; }
+}
+/* En mobile la cabecera y la banda final ya llevan el CTA */
+@media (max-width: 899px) { .org__aside .cta-card { display: none; } }
 
 /* 5.10 Aranceles -------------------------------------------------------- */
 .fees { display: grid; gap: var(--sp-8); }
