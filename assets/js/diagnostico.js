@@ -15,7 +15,7 @@
 
   function validate() {
     var firstInvalid = null;
-    ['donde', 'tipo', 'armas', 'puertos', 'aeropuertos', 'datos', 'sociedad'].forEach(function (name) {
+    ['donde', 'tipo', 'armas', 'puertos', 'datos', 'sociedad'].forEach(function (name) {
       var ok = values(name).length > 0;
       var fs = document.getElementById('q-' + name);
       var err = document.getElementById(name + '-error');
@@ -74,10 +74,6 @@
         : ' Atención: la PNA pide como antecedente la habilitación vigente en la jurisdicción de origen (CABA o PBA).';
       required.push(item('pna', 'Vas a operar en puertos, terminales o vías navegables. Se suma a tu habilitación de origen.' + origen));
       keys.push('pna');
-    }
-    if (one('aeropuertos') === 'si') {
-      required.push(item('psa', 'Vas a operar en el ámbito aeroportuario, donde la habilitación de la PSA es obligatoria.'));
-      keys.push('psa');
     }
     var datos = one('datos');
     if (datos === 'si' || datos === 'nose') {

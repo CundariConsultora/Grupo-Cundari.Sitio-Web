@@ -18,7 +18,7 @@ python _partes/servir.py
 ```
 Grupo-Cundari.Sitio-Web/
 ├── index.html                Home
-├── organismos/               caba, pba, renar, pna, psa, proteccion-datos
+├── organismos/               caba, pba, renar, pna, proteccion-datos
 ├── capacitacion.html         Servicio
 ├── desuscribir.html          Formulario para dejar un servicio
 ├── _ocultas/                 Páginas armadas sin publicar (cobertura nacional)
@@ -101,7 +101,6 @@ Contacto, baja y desuscripción de servicios se envían por [Web3Forms](https://
 - [ ] **Política de privacidad:** borrador. Validar con asesoría legal; completar razón social, CUIT y plazo de conservación.
 - [ ] **Unidad Tarifaria del 1.er trimestre 2027:** cargarla en `assets/js/datos.js` cuando se publique.
 - [ ] **Dictámenes técnicos:** falta toda la descripción del servicio (hoy muestra un aviso).
-- [ ] **PSA:** requisitos detallados para personas físicas y jurídicas (hoy remite a la página oficial).
 - [ ] **Capacitación:** modalidad, sedes y aranceles de los cursos.
 - [ ] **Cobertura nacional:** oculta en `_ocultas/`. Para publicarla: moverla a la raíz, enlazarla en `_partes/header.html` y sumarla a `sitemap.xml`.
 - [ ] **Boletín mensual:** las suscripciones llegan por mail vía Web3Forms. Hay que armar la lista y enviar el boletín (por ejemplo, con Mailchimp o Brevo).
