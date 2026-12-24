@@ -22,7 +22,6 @@ Grupo-Cundari.Sitio-Web/
 ├── capacitacion.html         Servicio
 ├── desuscribir.html          Formulario para dejar un servicio
 ├── _ocultas/                 Páginas armadas sin publicar (cobertura nacional)
-├── dictamenes-tecnicos.html  Servicio (contenido a completar)
 ├── diagnostico.html          Herramienta: ¿Qué habilitaciones necesito?
 ├── enlaces.html              Links oficiales por organismo
 ├── _partes/                  Header y footer compartidos, scripts (no se publica)

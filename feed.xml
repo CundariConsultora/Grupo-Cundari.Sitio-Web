@@ -36,7 +36,7 @@
     <guid isPermaLink="true">https://cundari.com.ar/novedades.html#p1</guid>
     <pubDate>Wed, 02 Dec 2026 09:00:00 -0300</pubDate>
     <category>PBA</category>
-    <description>Desde el 10 de diciembre de 2026 las presentaciones ante la Dirección Provincial son digitales: archivos PDF en un pendrive, de lunes a jueves de 8 a 13. Cada archivo va identificado por trámite, dentro de una carpeta con el número de prestadora, y en cada presentación tiene que figurar el correo registrado.</description>
+    <description>Desde el 10 de diciembre de 2026 las presentaciones ante la Dirección Provincial son digitales, en un pendrive, de lunes a jueves de 8 a 13. Los PDF van identificados por trámite, en una carpeta con el número de prestadora, y no reemplazan los listados en Excel, que se entregan en el mismo pendrive. Si falta el correo registrado, rechazan la presentación completa.</description>
   </item>
   <item>
     <title>La Unidad Tarifaria subió a $984,77</title>
@@ -55,6 +55,30 @@
     <description>Desde el 1 de julio de 2026 se envían solo desde credenciales.dpgsp@mseg.gba.gov.ar. Revisá que el correo declarado por tu empresa esté al día y mirá también la carpeta de spam.</description>
   </item>
   <item>
+    <title>Obras en bancos: nuevo aviso previo para empresas de seguridad electrónica</title>
+    <link>https://cundari.com.ar/novedades.html#c3</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#c3</guid>
+    <pubDate>Mon, 22 Jun 2026 09:00:00 -0300</pubDate>
+    <category>CABA</category>
+    <description>La Disposición 181/DGSPCB/2026 ordena a los bancos avisar a su prestadora cuando una obra afecte el sistema de seguridad. La prestadora hace el trámite ante la Dirección General con 72 horas hábiles de anticipación, firmado por su Director Técnico o Responsable Técnico.</description>
+  </item>
+  <item>
+    <title>Las agencias se reinscriben en RENAR cada 5 años</title>
+    <link>https://cundari.com.ar/novedades.html#r2</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#r2</guid>
+    <pubDate>Wed, 27 May 2026 09:00:00 -0300</pubDate>
+    <category>RENAR</category>
+    <description>Los usuarios colectivos, entre ellos las agencias de seguridad, ya no hacen la reinscripción todos los años ni pagan la tasa anual. Los cambios en la empresa se informan dentro de los 30 días.</description>
+  </item>
+  <item>
+    <title>RENAR acepta certificaciones internacionales para chalecos antibalas</title>
+    <link>https://cundari.com.ar/novedades.html#r3</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#r3</guid>
+    <pubDate>Wed, 27 May 2026 09:00:00 -0300</pubDate>
+    <category>RENAR</category>
+    <description>Se reconocen normas como NIJ, VPAM, Home Office y EN para certificar chalecos y otras protecciones. El organismo busca ampliar la oferta de productos sin bajar los controles.</description>
+  </item>
+  <item>
     <title>Nuevas herramientas para agilizar el alta de vigiladores sin arma en CABA</title>
     <link>https://cundari.com.ar/novedades.html#n1</link>
     <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n1</guid>
@@ -67,6 +91,14 @@
     <guid isPermaLink="true">https://cundari.com.ar/novedades.html#n2</guid>
     <category>RENAR</category>
     <description>El Registro Nacional de Armas digitalizó el trámite de la Credencial de Legítimo Usuario a través de la plataforma MiRENAR y eliminó la obligación de renovación periódica para el personal de fuerzas de seguridad, fuerzas armadas y servicio penitenciario en actividad.</description>
+  </item>
+  <item>
+    <title>Nuevas reglas para la vigilancia electrónica en la Ciudad</title>
+    <link>https://cundari.com.ar/novedades.html#c4</link>
+    <guid isPermaLink="true">https://cundari.com.ar/novedades.html#c4</guid>
+    <pubDate>Thu, 16 Apr 2026 09:00:00 -0300</pubDate>
+    <category>CABA</category>
+    <description>La Disposición 116/DGSPCB/2026 fija los requisitos y obligaciones de las empresas de monitoreo, cámaras y alarmas, y reemplaza a la 343/DGSPCB/2025.</description>
   </item>
   <item>
     <title>Nuevas tasas de seguridad privada en la Provincia</title>

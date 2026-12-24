@@ -382,6 +382,21 @@ select.input {
 .notice .icon { color: var(--link); margin-top: .15em; }
 .notice strong { color: var(--text); font-weight: 600; }
 
+/* 4.7b Aviso destacado: para cambios que frenan un trámite. Usar de a uno por página. */
+.aviso { display: grid; gap: var(--sp-4); padding: var(--sp-5); border-radius: var(--r-lg); background: var(--brand-copper); color: #fff; }
+.aviso__icon { width: 56px; height: 56px; padding: 12px; border-radius: 50%; background: #fff; fill: none; stroke: var(--brand-copper); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.aviso .aviso__texto h2 { margin: 0 0 var(--sp-2); color: #fff; font-size: var(--fs-lg); line-height: 1.2; }
+.aviso .aviso__texto p { margin: 0; color: #fff; }
+.aviso ul { display: grid; gap: var(--sp-2); margin: var(--sp-4) 0; padding-left: 1.2em; list-style: disc; font-weight: 500; }
+.aviso__links { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); }
+.aviso a { padding-block: 6px; color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.aviso a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.org__main > .aviso { margin-bottom: var(--sp-6); }
+.cifras + .aviso { margin-top: var(--sp-7); }
+.aviso + .articles { margin-top: var(--sp-6); }
+.section .aviso:has(+ .articles) { max-width: 880px; }
+@media (min-width: 600px) { .aviso { grid-template-columns: auto 1fr; gap: var(--sp-5); padding: var(--sp-6); } }
+
 /* 4.8 Tabla (aranceles) ------------------------------------------------- */
 .table-wrap { border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; background: var(--surface); }
 .table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
