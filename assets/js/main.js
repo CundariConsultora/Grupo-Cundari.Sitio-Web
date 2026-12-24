@@ -285,6 +285,52 @@
   });
 
   /* ---------------------------------------------------------------------
+     Portada: una foto por gestión, cambia cada 5 segundos
+     --------------------------------------------------------------------- */
+  document.querySelectorAll('[data-fotos]').forEach(function (box) {
+    var fotos = Array.prototype.slice.call(box.querySelectorAll('img'));
+    var link = box.querySelector('[data-foto-link]'), btn = box.querySelector('[data-pause]');
+    var active = 0, hold = false, visible = true, timer;
+    var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Cada foto se baja recién cuando le toca a la anterior
+    function load(i) {
+      var f = fotos[i];
+      if (!f.dataset.src) return;
+      f.srcset = f.dataset.srcset; f.src = f.dataset.src;
+      delete f.dataset.src; delete f.dataset.srcset;
+    }
+    function next() {
+      var i = (active + 1) % fotos.length;
+      if (paused || hold || !visible || document.hidden || box.querySelector(':focus-visible')) return;
+      load(i);
+      if (!fotos[i].complete) return;
+      // Si una foto no se pudo bajar, se saltea
+      if (!fotos[i].naturalWidth) { fotos.splice(i, 1); if (i < active) active--; return; }
+      fotos[active].classList.remove('is-active');
+      fotos[i].classList.add('is-active');
+      link.textContent = fotos[i].dataset.rotulo;
+      link.href = fotos[i].dataset.href;
+      active = i;
+      load((i + 1) % fotos.length);
+    }
+    function start() { clearInterval(timer); timer = setInterval(next, 5000); }
+    function setPaused(p) {
+      paused = p;
+      box.classList.toggle('is-paused', p);
+      btn.setAttribute('aria-label', p ? 'Reanudar las fotos' : 'Pausar las fotos');
+      start();
+    }
+    btn.hidden = false;
+    btn.addEventListener('click', function () { setPaused(!paused); });
+    box.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hold = true; });
+    box.addEventListener('pointerleave', function () { hold = false; start(); });
+    new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }).observe(box);
+    window.addEventListener('load', function () { if (!paused) load(1); });
+    setPaused(paused);
+  });
+
+  /* ---------------------------------------------------------------------
      Mostrar / ocultar contraseña
      --------------------------------------------------------------------- */
   document.querySelectorAll('.password-toggle').forEach(function (btn) {

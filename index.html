@@ -115,12 +115,22 @@
       </div>
     </div>
     <!-- Los aros retoman la idea del manual (envolver y proteger). Son un recurso gráfico, no el logo. -->
-    <div class="hero__aros">
-      <img src="assets/img/portada-circulo-900.webp" srcset="assets/img/portada-circulo-520.webp 520w, assets/img/portada-circulo-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="Puerto Madero de noche, con el Puente de la Mujer" width="900" height="900" fetchpriority="high">
+    <!-- Una foto por gestión; main.js las rota cada 5 segundos. La de RENAR no lleva armas. -->
+    <div class="hero__aros" data-fotos>
+      <img class="is-active" src="assets/img/portada-pna-900.webp" srcset="assets/img/portada-pna-520.webp 520w, assets/img/portada-pna-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="Puerto Madero de noche, con el Puente de la Mujer" width="900" height="900" data-rotulo="Puertos: Prefectura Naval" data-href="organismos/pna.html" fetchpriority="high">
+      <img data-src="assets/img/portada-caba-900.webp" data-srcset="assets/img/portada-caba-520.webp 520w, assets/img/portada-caba-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="El Obelisco y la avenida 9 de Julio vistos desde el aire" width="900" height="900" data-rotulo="Ciudad de Buenos Aires" data-href="organismos/caba.html">
+      <img data-src="assets/img/portada-pba-900.webp" data-srcset="assets/img/portada-pba-520.webp 520w, assets/img/portada-pba-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="La catedral de La Plata" width="900" height="900" data-rotulo="Provincia de Buenos Aires" data-href="organismos/pba.html">
+      <img data-src="assets/img/portada-renar-900.webp" data-srcset="assets/img/portada-renar-520.webp 520w, assets/img/portada-renar-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="Puerta de una bóveda de seguridad" width="900" height="900" data-rotulo="RENAR" data-href="organismos/renar.html">
+      <img data-src="assets/img/portada-psa-900.webp" data-srcset="assets/img/portada-psa-520.webp 520w, assets/img/portada-psa-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="Un avión en la pista al atardecer" width="900" height="900" data-rotulo="Aeropuertos: PSA" data-href="organismos/psa.html">
+      <img data-src="assets/img/portada-datos-900.webp" data-srcset="assets/img/portada-datos-520.webp 520w, assets/img/portada-datos-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="Un candado apoyado sobre un teclado" width="900" height="900" data-rotulo="Protección de datos" data-href="organismos/proteccion-datos.html">
       <svg viewBox="0 0 950 950" aria-hidden="true" focusable="false">
         <circle class="aro aro--1" cx="475" cy="475" r="392" pathLength="100"/>
         <circle class="aro aro--2" cx="475" cy="475" r="452" pathLength="100"/>
       </svg>
+      <div class="hero__rotulo">
+        <a href="organismos/pna.html" data-foto-link>Puertos: Prefectura Naval</a>
+        <button type="button" data-pause aria-label="Pausar las fotos" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="m8 5 11 7-11 7z"/></svg></button>
+      </div>
     </div>
   </div>
 </section>

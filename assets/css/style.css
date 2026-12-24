@@ -531,12 +531,26 @@ select.input {
 .hero .btn:focus-visible { outline-color: var(--brand-dark); }
 .hero__aros { position: relative; width: min(100%, 420px); aspect-ratio: 1; margin-inline: auto; }
 .hero__aros img { position: absolute; inset: 11.5%; width: 77%; height: 77%; border-radius: 50%; object-fit: cover; }
-.hero__aros svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hero__aros img { opacity: 0; visibility: hidden; transition: opacity 1s var(--ease), visibility 0s 1s; }
+.hero__aros img.is-active { opacity: 1; visibility: visible; transition: opacity 1s var(--ease); }
+.hero__aros > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hero__rotulo { position: absolute; z-index: 1; left: 50%; bottom: 17%; transform: translateX(-50%); display: flex; align-items: center; width: max-content; border-radius: 99px; background: #fff; color: var(--brand-dark); }
+.hero__rotulo a { padding: 10px 8px 10px 18px; min-height: 44px; display: flex; align-items: center; color: inherit; font-size: .9375rem; font-weight: 600; line-height: 1.2; text-decoration: none; white-space: nowrap; }
+.hero__rotulo a:hover { text-decoration: underline; }
+.hero__rotulo a:only-child, .hero__rotulo a:has(+ [hidden]) { padding-right: 18px; }
+.hero__rotulo button { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.hero__rotulo button[hidden] { display: none; }
+.hero__rotulo :focus-visible { outline: 3px solid var(--brand-dark); outline-offset: 2px; }
 .aro { fill: none; stroke-width: 26; }
 .aro--1 { stroke: var(--brand-deep); stroke-dasharray: 62 100; transform: rotate(95deg); transform-origin: center; }
 .aro--2 { stroke: #fff; stroke-dasharray: 46 100; transform: rotate(-150deg); transform-origin: center; }
-@media (max-width: 599px) { .hero__actions .btn { flex: 1 1 100%; } }
+@media (max-width: 599px) {
+  .hero__actions .btn { flex: 1 1 100%; }
+  .hero__rotulo a { padding-left: 14px; font-size: .8125rem; }
+  .hero__rotulo button { margin-left: -8px; }
+}
 @media (min-width: 900px) {
+  .hero__rotulo { bottom: 27%; }
   .hero__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; padding-block: var(--sp-6) calc(var(--sp-8) + var(--sp-7)); }
   .hero__texto { position: relative; z-index: 1; }
   .hero__aros { width: clamp(480px, 47vw, 660px); margin: -3% 0 -16% 3%; justify-self: start; }
