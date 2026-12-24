@@ -1,4 +1,6 @@
-# Web-Consultora — Grupo Cundari
+# Grupo Cundari
+
+Este es el repositorio vigente del sitio. El anterior, `MauroCundariDLC/Web-Consultora`, queda como archivo.
 
 Sitio institucional de **Grupo Cundari**, especialistas en habilitaciones y trámites de seguridad privada en Argentina.
 
@@ -7,14 +9,14 @@ HTML + CSS estático, sin frameworks ni build step. Se publica tal cual en GitHu
 ## Cómo verlo localmente
 
 ```bash
-python -m http.server 8001
-# abrir http://localhost:8001
+python -m http.server 3000
+# abrir http://localhost:3000
 ```
 
 ## Estructura
 
 ```
-Web-Consultora/
+Grupo-Cundari/
 ├── index.html                Home
 ├── organismos/               caba, pba, renar, pna, psa, proteccion-datos
 ├── capacitacion.html         Servicio
@@ -94,7 +96,7 @@ Contacto y baja se envían por [Web3Forms](https://web3forms.com). La lógica es
 
 ## Pendientes / a confirmar
 
-- [ ] **Testimonios:** se retiraron los de ejemplo. Volver a publicar la sección solo con comentarios reales y autorizados.
+- [ ] **Testimonios:** la portada muestra tres con la etiqueta "Ejemplo". Reemplazarlos por reales y autorizados, y borrar la etiqueta de cada uno.
 - [ ] **Casos resueltos:** la sección está lista pero comentada en `index.html` (buscar `CASOS RESUELTOS`). Completar con casos reales y descomentar.
 - [ ] **Política de privacidad:** borrador. Validar con asesoría legal; completar razón social, CUIT y plazo de conservación.
 - [ ] **Unidad Tarifaria del 1.er trimestre 2027:** cargarla en `assets/js/datos.js` cuando se publique.

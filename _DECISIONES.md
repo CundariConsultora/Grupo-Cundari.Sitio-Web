@@ -1,6 +1,6 @@
 # Decisiones del rediseño
 
-24 de diciembre de 2026, rama `rediseno-v2`.
+24 de diciembre de 2026.
 
 **Cómo contestar:** en cada punto poné una **X** entre los corchetes, y un comentario si querés. Después pedile a Claude: "aplicá las respuestas de `_DECISIONES.md`". Lo que dejes sin marcar queda como está ahora.
 
@@ -52,12 +52,12 @@ Comentario:
 
 ## Contenido
 
-### 6. Testimonios retirados
+### 6. Testimonios (contestado: vuelven)
 - **Antes:** tres comentarios de ejemplo (María García, Juan Rodríguez y Sofía López) que se veían como reales.
-- **Ahora:** no están.
-- **Recomendación:** no volver a ponerlos. Presentar opiniones inventadas como reales es publicidad engañosa. Si me pasás comentarios reales y autorizados, la sección vuelve.
+- **Ahora:** están los tres en la portada, con la etiqueta "Ejemplo" a la vista, para mostrarle a cada cliente cómo queda el suyo.
+- **Por qué la etiqueta:** sin ella, una opinión inventada pasaría por real. Se borra cuando cargues cada testimonio verdadero.
 
-Respuesta: [ ] Queda  [ ] Vuelve con testimonios reales
+Respuesta: [X] Vuelven, para mostrarles a los clientes
 Comentario:
 
 ### 7. Página nueva: Links oficiales

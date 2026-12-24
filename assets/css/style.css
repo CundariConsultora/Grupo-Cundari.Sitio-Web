@@ -432,6 +432,29 @@ select.input {
 .tab-panel:focus-visible { outline-offset: 8px; }
 .quotes:focus-visible { outline-offset: 4px; }
 
+/* Testimonios ------------------------------------------------------------ */
+.quotes { display: grid; gap: var(--sp-4); }
+.quote { display: flex; flex-direction: column; gap: var(--sp-4); }
+.quote__top { display: flex; justify-content: space-between; align-items: center; }
+.rating { color: var(--brand-copper); letter-spacing: .15em; }
+.quote blockquote p { color: var(--text); font-size: var(--fs-base); }
+.quote figcaption { margin-top: auto; padding-top: var(--sp-4); border-top: 1px solid var(--line); font-size: var(--fs-sm); }
+.quote figcaption strong { display: block; color: var(--brand-deep); font-weight: 600; }
+.quote figcaption span { color: var(--text-muted); font-size: var(--fs-xs); }
+@media (max-width: 899px) {
+  .quotes { grid-auto-flow: column; grid-auto-columns: min(85%, 360px); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--sp-3); }
+  .quote { scroll-snap-align: start; }
+}
+@media (min-width: 900px) { .quotes { grid-template-columns: repeat(3, 1fr); gap: var(--sp-5); } }
+
+/* Cambio de marca -------------------------------------------------------- */
+.rebrand { background: var(--brand-copper); color: #fff; font-size: var(--fs-sm); }
+.rebrand .container { display: block; padding-block: var(--sp-2); text-align: center; }
+.rebrand a { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
+.marca { display: grid; gap: var(--sp-5); align-items: center; }
+.marca img { width: 120px; height: auto; }
+@media (min-width: 700px) { .marca { grid-template-columns: auto 1fr; gap: var(--sp-7); } .marca img { width: 180px; } }
+
 /* 4.12 Banda de cierre con CTA ----------------------------------------- */
 .cta-band {
   display: grid; gap: var(--sp-5); padding: var(--sp-6);
