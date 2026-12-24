@@ -765,6 +765,8 @@ select.input {
 
 @media (min-width: 600px) { .fees .table .amount, .fees .table thead th:nth-child(2) { text-align: right; } }
 
+.fee-block__note .text-link + .text-link { margin-left: var(--sp-4); }
+
 /* 5.11 Novedades -------------------------------------------------------- */
 .articles { display: grid; gap: var(--sp-5); max-width: 880px; }
 .article { display: grid; gap: var(--sp-5); scroll-margin-top: calc(var(--header-h) + var(--sp-5)); }
@@ -930,6 +932,7 @@ select.input {
 /* Índice de la página de valores */
 .jump { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); margin-bottom: var(--sp-7); padding-block: var(--sp-3); border-block: 1px solid var(--line); font-size: var(--fs-sm); font-weight: 600; }
 .jump a { padding-block: var(--sp-1); }
+@media (min-width: 600px) { .fees .table--3 thead th:nth-child(2) { text-align: left; } .fees #caba .table--3 thead th:nth-child(3), .fees #ut .table--3 thead th:nth-child(2) { text-align: right; } }
 .fee-block, .calc { scroll-margin-top: calc(var(--header-h) + var(--sp-5)); }
 
 /* 5.20 Boletín ---------------------------------------------------------- */

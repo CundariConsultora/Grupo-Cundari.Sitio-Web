@@ -21,6 +21,9 @@ Web-Consultora/
 ├── cobertura-nacional.html   Servicio: habilitación por provincia
 ├── dictamenes-tecnicos.html  Servicio (contenido a completar)
 ├── diagnostico.html          Herramienta: ¿Qué habilitaciones necesito?
+├── enlaces.html              Links oficiales por organismo
+├── _DECISIONES.md            Decisiones del rediseño, para contestar
+├── _partes/                  Header y footer compartidos, scripts (no se publica)
 ├── calendario.html           Herramienta: vencimientos con fuente oficial
 ├── aranceles.html            Tablas + calculadora de aranceles
 ├── guia-vigilador.html       Guía para postulantes (para compartir)
@@ -32,10 +35,12 @@ Web-Consultora/
 ├── assets/
 │   ├── css/style.css         Tokens + componentes + páginas
 │   ├── js/main.js            Navegación, formularios, pestañas, fechas, compartir
+│   ├── js/datos.js           UT y fechas: lo único a editar cada trimestre
+│   ├── js/valores.js         Muestra datos.js en las páginas
 │   ├── js/diagnostico.js     Lógica del diagnóstico
 │   ├── js/calculadora.js     Lógica de la calculadora
 │   ├── img/                  Logos, fotos (.webp 480/960), og-cundari.jpg
-│   └── downloads/            Guía PDF de CABA, calendario-cundari.ics
+│   └── downloads/            Guía PDF de CABA
 ├── site.webmanifest · sitemap.xml · robots.txt
 ```
 
@@ -43,8 +48,9 @@ Web-Consultora/
 
 | Qué | Dónde | Cuándo |
 |---|---|---|
-| Valor de la Unidad Tarifaria | `aranceles.html`: tabla **y** `<option>` de la calculadora | Cada trimestre |
-| Fechas límite nuevas | `calendario.html` (lista de fechas) y `assets/downloads/calendario-cundari.ics` | Cuando un organismo publique un aviso |
+| Valor de la Unidad Tarifaria | `assets/js/datos.js` (único lugar) | Cada trimestre. Con `valor: null` el sitio muestra "En revisión" |
+| Tasas de PBA y RENAR | `aranceles.html` (tabla y `data-precio` de la calculadora), `index.html`, `organismos/pba.html`, `organismos/renar.html` | Cuando salga una resolución |
+| Fechas límite nuevas | `assets/js/datos.js` (el .ics se genera solo) | Cuando un organismo publique un aviso |
 | Sello "Contenido actualizado" | Cabecera de cada página de servicio, FAQ, aranceles, calendario | Al verificar el contenido contra la fuente oficial |
 | Novedades | `novedades.html` **y** `feed.xml` | Con cada novedad |
 
@@ -56,10 +62,11 @@ Todo está definido como variables al inicio de `assets/css/style.css`.
 
 | Token | Valor | Uso |
 |---|---|---|
-| `--brand-deep` | `#1D4A5D` | Color principal: títulos, enlaces y fondos |
+| `--brand-deep` | `#1D4A5D` | Color principal: títulos y enlaces |
+| `--brand-dark` | `#122E39` | Fondos oscuros |
 | `--brand-aqua` | `#3B8EA5` | Acentos, íconos y foco |
 | `--brand-copper` | `#9C5A36` | Botón primario y detalles |
-| `--ink` | `#1F1A17` | Texto principal |
+| `--ink` | `#243B45` | Texto principal |
 
 - **Tipografía:** Montserrat (400/500/600/700/800), escala de 7 pasos (`--fs-xs` a `--fs-2xl`).
 - **Espaciado:** escala de 4px (`--sp-1` a `--sp-9`). **Radios:** 4 / 8 / 12px. **Sombras:** 3 niveles.
@@ -69,7 +76,11 @@ Todo está definido como variables al inicio de `assets/css/style.css`.
 
 ## Editar header o footer
 
-El header y el footer están repetidos, idénticos, en las 20 páginas (no hay includes sin build step). Si cambiás uno, replicá el cambio en todas. En las páginas de `organismos/` las rutas llevan el prefijo `../`.
+Editá `_partes/header.html` o `_partes/footer.html` y corré `python _partes/sincronizar.py`: copia el cambio en las 21 páginas.
+
+## Revisar antes de publicar
+
+`python _partes/verificar.py --externos` controla links internos, anclas, imágenes y links oficiales.
 
 ## Íconos
 
@@ -83,10 +94,10 @@ Contacto y baja se envían por [Web3Forms](https://web3forms.com). La lógica es
 
 ## Pendientes / a confirmar
 
-- [ ] **Testimonios:** los tres actuales son de ejemplo. Reemplazar por comentarios reales, con autorización.
+- [ ] **Testimonios:** se retiraron los de ejemplo. Volver a publicar la sección solo con comentarios reales y autorizados.
 - [ ] **Casos resueltos:** la sección está lista pero comentada en `index.html` (buscar `CASOS RESUELTOS`). Completar con casos reales y descomentar.
 - [ ] **Política de privacidad:** borrador. Validar con asesoría legal; completar razón social, CUIT y plazo de conservación.
-- [ ] **Unidad Tarifaria CABA del 3er trimestre 2026:** falta el valor (tabla y calculadora).
+- [ ] **Unidad Tarifaria del 1.er trimestre 2027:** cargarla en `assets/js/datos.js` cuando se publique.
 - [ ] **Dictámenes técnicos:** falta toda la descripción del servicio (hoy muestra un aviso).
 - [ ] **PSA:** requisitos detallados para personas físicas y jurídicas (hoy remite a la página oficial).
 - [ ] **Capacitación:** modalidad, sedes y aranceles de los cursos.

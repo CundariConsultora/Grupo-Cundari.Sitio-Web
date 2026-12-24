@@ -8,7 +8,8 @@
   var utOut = document.getElementById('calc-ut-out');
   var total = document.getElementById('calc-total');
   var filas = Array.prototype.slice.call(document.querySelectorAll('[data-precio]'));
-  var fmt = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 2 });
+  var numero = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var fmt = { format: function (n) { return '$' + numero.format(n); } };
 
   function num(el) { var v = parseFloat(el.value); return isFinite(v) && v > 0 ? v : 0; }
 

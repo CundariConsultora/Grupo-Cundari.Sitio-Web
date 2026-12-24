@@ -9,7 +9,8 @@
   var hoy = new Date(); hoy.setHours(0, 0, 0, 0);
   function fecha(iso) { var p = iso.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); }
   function dias(iso) { return Math.round((fecha(iso) - hoy) / DAY); }
-  var pesos = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 2 });
+  var numero = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pesos = { format: function (n) { return '$' + numero.format(n); } };
   var larga = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'long' });
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function externo(url, text) {
