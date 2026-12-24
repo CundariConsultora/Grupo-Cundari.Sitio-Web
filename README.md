@@ -1,6 +1,6 @@
-# Web-Consultora — CUNDARI Consultoría & Gestión
+# Web-Consultora — Grupo Cundari
 
-Sitio institucional de **CUNDARI Consultoría & Gestión**, especialistas en habilitaciones y trámites de seguridad privada en Argentina.
+Sitio institucional de **Grupo Cundari**, especialistas en habilitaciones y trámites de seguridad privada en Argentina.
 
 HTML + CSS estático, sin frameworks ni build step. Se publica tal cual en GitHub Pages.
 
@@ -56,22 +56,20 @@ Todo está definido como variables al inicio de `assets/css/style.css`.
 
 | Token | Valor | Uso |
 |---|---|---|
-| `--indigo` | `#282276` | Color principal: títulos, fondos de encabezado |
-| `--indigo-deep` | `#1B1852` | Footer |
-| `--celeste` | `#0093D9` | Íconos, bordes, foco. **No** para texto chico (no llega a 4,5:1) |
-| `--link` | `#0072A8` | Celeste oscurecido para links de texto (5,3:1) |
-| `--gold` | `#E8A33D` | **Solo** el botón primario (CTA) |
+| `--brand-deep` | `#1D4A5D` | Color principal: títulos, enlaces y fondos |
+| `--brand-aqua` | `#3B8EA5` | Acentos, íconos y foco |
+| `--brand-copper` | `#9C5A36` | Botón primario y detalles |
 | `--ink` | `#1F1A17` | Texto principal |
 
-- **Tipografía:** solo Poppins (400/500/600), escala de 7 pasos (`--fs-xs` a `--fs-2xl`).
+- **Tipografía:** Montserrat (400/500/600/700/800), escala de 7 pasos (`--fs-xs` a `--fs-2xl`).
 - **Espaciado:** escala de 4px (`--sp-1` a `--sp-9`). **Radios:** 4 / 8 / 12px. **Sombras:** 3 niveles.
 - **Breakpoints:** 600 / 900 / 1200px, mobile-first.
-- **Botones:** `.btn` + `--primary` (dorado), `--secondary` (índigo), `--tertiary` (contorno), `--on-dark`.
+- **Botones:** `.btn` + `--primary` (cobre), `--secondary` (azul petróleo), `--tertiary` (contorno), `--on-dark`.
 - **Accesibilidad:** todos los pares de color cumplen WCAG 2.1 AA; foco visible en todo; respeta `prefers-reduced-motion`.
 
 ## Editar header o footer
 
-El header y el footer están repetidos, idénticos, en las 13 páginas (no hay includes sin build step). Si cambiás uno, replicá el cambio en todas. En las páginas de `organismos/` las rutas llevan el prefijo `../`.
+El header y el footer están repetidos, idénticos, en las 20 páginas (no hay includes sin build step). Si cambiás uno, replicá el cambio en todas. En las páginas de `organismos/` las rutas llevan el prefijo `../`.
 
 ## Íconos
 
