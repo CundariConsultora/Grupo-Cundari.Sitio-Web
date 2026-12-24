@@ -238,6 +238,53 @@
   });
 
   /* ---------------------------------------------------------------------
+     Carruseles: la pieza del centro se agranda. Avanzan cada 3 segundos y se
+     detienen con el mouse o el foco encima, y con "reducir movimiento"
+     --------------------------------------------------------------------- */
+  document.querySelectorAll('[data-carousel]').forEach(function (car) {
+    var items = Array.prototype.slice.call(car.querySelector('.carousel__track').children);
+    var n = items.length, half = Math.floor(n / 2), active = 0, last = [];
+    var pauseBtn = car.querySelector('[data-pause]');
+    var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hold = false, visible = false;
+
+    function render() {
+      items.forEach(function (it, i) {
+        var o = ((i - active + half) % n + n) % n - half;
+        // El que pasa de una punta a la otra no cruza la pantalla
+        it.classList.toggle('is-wrap', last[i] !== undefined && Math.abs(o - last[i]) > 1);
+        it.classList.toggle('is-active', o === 0);
+        it.style.setProperty('--o', o);
+        last[i] = o;
+      });
+    }
+    function go(d) { active = (active + d + n) % n; render(); }
+    function setPaused(p) {
+      paused = p;
+      car.classList.toggle('is-paused', p);
+      pauseBtn.setAttribute('aria-label', p ? 'Reanudar' : 'Pausar');
+    }
+    car.classList.add('is-ready');
+    render(); setPaused(paused);
+    car.querySelector('[data-prev]').addEventListener('click', function () { go(-1); });
+    car.querySelector('[data-next]').addEventListener('click', function () { go(1); });
+    pauseBtn.addEventListener('click', function () { setPaused(!paused); });
+    var track = car.querySelector('.carousel__track');
+    track.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hold = true; });
+    track.addEventListener('pointerleave', function () { hold = false; });
+    var x0 = null;
+    track.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+    });
+    new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }).observe(car);
+    setInterval(function () {
+      if (!paused && !hold && visible && !document.hidden && !car.querySelector(':focus-visible')) go(1);
+    }, 3000);
+  });
+
+  /* ---------------------------------------------------------------------
      Mostrar / ocultar contraseña
      --------------------------------------------------------------------- */
   document.querySelectorAll('.password-toggle').forEach(function (btn) {

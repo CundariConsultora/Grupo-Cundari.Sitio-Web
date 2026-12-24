@@ -1,7 +1,7 @@
 /* DATOS QUE CAMBIAN: este es el único archivo a editar para la Unidad Tarifaria y las fechas.
-   Lo leen la portada, "Valores y tasas" y "Vencimientos".
+   Lo leen la portada, "Valores y tasas" (con la calculadora) y "Vencimientos".
 
-   - ut: una línea por trimestre. Mientras no haya valor oficial, dejar valor: null
+   - ut: una línea por trimestre. El sitio muestra solo la vigente. Mientras no haya valor oficial, dejar valor: null
      (el sitio avisa que está en revisión en vez de mostrar un valor viejo).
    - fechas: el sitio las ordena, cuenta los días y pasa solas las vencidas a "Fechas ya cumplidas".
    - Fechas en formato AAAA-MM-DD. Los importes van con punto decimal y sin separador de miles. */
@@ -9,10 +9,7 @@ window.CUNDARI_DATOS = {
   revisado: '2026-12-24',
 
   ut: [
-    { nombre: '1.er trimestre 2026 (ene-mar)', desde: '2026-01-01', hasta: '2026-03-31', valor: 807.23, norma: 'Resolución 4/SSHA/2025', fuente: 'https://boletinoficial.buenosaires.gob.ar/normativaba/norma/832052' },
-    { nombre: '2.º trimestre 2026 (abr-jun)', desde: '2026-04-01', hasta: '2026-06-30', valor: 858.32, norma: 'Resolución 1/SSHA/2026', fuente: 'https://boletinoficial.buenosaires.gob.ar/normativaba/norma/846224' },
-    { nombre: '3.er trimestre 2026 (jul-sep)', desde: '2026-07-01', hasta: '2026-09-30', valor: 906.12, norma: 'Resolución 2/SSHA/2026', fuente: 'https://boletinoficial.buenosaires.gob.ar/normativaba/norma/862241' },
-    { nombre: '4.º trimestre 2026 (oct-dic)', desde: '2026-10-01', hasta: '2026-12-31', valor: 984.77, norma: 'Resolución 3/SSHA/2026', fuente: 'https://boletinoficial.buenosaires.gob.ar/normativaba/norma/878618' },
+    { nombre: '4.º trimestre 2026 (oct-dic)', desde: '2026-10-01', hasta: '2026-12-31', valor: 984.77, norma: 'Resolución 3/SSHA/2026', fuente: 'https://static.buenosaires.gob.ar/sites/default/files/2026-10/RS-2026-42479525-GCABA-SSHA.pdf' },
     { nombre: '1.er trimestre 2027 (ene-mar)', desde: '2027-01-01', hasta: '2027-03-31', valor: null, norma: 'Página de la Unidad Tarifaria', fuente: 'https://buenosaires.gob.ar/haciendayfinanzas/unidad-tarifaria' }
   ],
 

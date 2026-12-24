@@ -23,6 +23,7 @@
   // Trimestre en curso: puede no tener valor cargado todavía
   var actual = D.ut.filter(function (t) { return dias(t.desde) <= 0 && dias(t.hasta) >= 0; })[0];
   var vigente = actual && actual.valor ? actual : null;
+  window.CUNDARI_UT = vigente; // la usa la calculadora
 
   /* Reloj de la portada */
   var dial = document.querySelector('.dial');
@@ -50,11 +51,11 @@
     n.textContent = vigente ? pesos.format(vigente.valor * +n.getAttribute('data-ut')) : 'A confirmar';
   });
 
-  /* Tabla de la UT y selector de la calculadora */
+  /* UT del trimestre en curso */
   var tabla = document.getElementById('ut-tabla');
   if (tabla) {
     tabla.textContent = '';
-    D.ut.forEach(function (t) {
+    (actual ? [actual] : []).forEach(function (t) {
       var tr = el('tr');
       var th = el('th', '', t.nombre); th.scope = 'row';
       if (t === actual) { th.appendChild(document.createTextNode(' ')); th.appendChild(el('span', 'tag', 'Vigente hoy')); }
@@ -63,15 +64,6 @@
       var tn = el('td'); tn.setAttribute('data-label', 'Fuente');
       if (t.fuente) tn.appendChild(externo(t.fuente, t.norma)); else tn.textContent = t.norma || '';
       tr.appendChild(th); tr.appendChild(td); tr.appendChild(tn); tabla.appendChild(tr);
-    });
-  }
-  var sel = document.getElementById('calc-q');
-  if (sel) {
-    sel.textContent = '';
-    D.ut.slice().reverse().forEach(function (t) {
-      var o = el('option', '', t.nombre + ': ' + (t.valor ? pesos.format(t.valor) : 'a confirmar'));
-      o.value = t.valor || ''; o.disabled = !t.valor; o.selected = t === vigente;
-      sel.appendChild(o);
     });
   }
 

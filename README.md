@@ -9,22 +9,22 @@ HTML + CSS estático, sin frameworks ni build step. Se publica tal cual en GitHu
 ## Cómo verlo localmente
 
 ```bash
-python -m http.server 3000
+python _partes/servir.py
 # abrir http://localhost:3000
 ```
 
 ## Estructura
 
 ```
-Grupo-Cundari/
+Grupo-Cundari.Sitio-Web/
 ├── index.html                Home
 ├── organismos/               caba, pba, renar, pna, psa, proteccion-datos
 ├── capacitacion.html         Servicio
-├── cobertura-nacional.html   Servicio: habilitación por provincia
+├── desuscribir.html          Formulario para dejar un servicio
+├── _ocultas/                 Páginas armadas sin publicar (cobertura nacional)
 ├── dictamenes-tecnicos.html  Servicio (contenido a completar)
 ├── diagnostico.html          Herramienta: ¿Qué habilitaciones necesito?
 ├── enlaces.html              Links oficiales por organismo
-├── _DECISIONES.md            Decisiones del rediseño, para contestar
 ├── _partes/                  Header y footer compartidos, scripts (no se publica)
 ├── calendario.html           Herramienta: vencimientos con fuente oficial
 ├── aranceles.html            Tablas + calculadora de aranceles
@@ -51,7 +51,7 @@ Grupo-Cundari/
 | Qué | Dónde | Cuándo |
 |---|---|---|
 | Valor de la Unidad Tarifaria | `assets/js/datos.js` (único lugar) | Cada trimestre. Con `valor: null` el sitio muestra "En revisión" |
-| Tasas de PBA y RENAR | `aranceles.html` (tabla y `data-precio` de la calculadora), `index.html`, `organismos/pba.html`, `organismos/renar.html` | Cuando salga una resolución |
+| Tasas de PBA | `aranceles.html`, `index.html`, `organismos/pba.html` | Cuando salga una resolución |
 | Fechas límite nuevas | `assets/js/datos.js` (el .ics se genera solo) | Cuando un organismo publique un aviso |
 | Sello "Contenido actualizado" | Cabecera de cada página de servicio, FAQ, aranceles, calendario | Al verificar el contenido contra la fuente oficial |
 | Novedades | `novedades.html` **y** `feed.xml` | Con cada novedad |
@@ -92,18 +92,18 @@ SVG embebidos en el HTML (sin Font Awesome):
 
 ## Formularios
 
-Contacto y baja se envían por [Web3Forms](https://web3forms.com). La lógica está en `main.js` (formularios con el atributo `data-web3forms`). El formulario de contacto acepta `?tramite=caba|pba|renar|pna|proteccion-datos|capacitacion` para preseleccionar el trámite.
+Contacto, baja y desuscripción de servicios se envían por [Web3Forms](https://web3forms.com). La lógica está en `main.js` (formularios con el atributo `data-web3forms`). El formulario de contacto acepta `?tramite=caba|pba|renar|pna|proteccion-datos|capacitacion|otras` para preseleccionar el trámite.
 
 ## Pendientes / a confirmar
 
-- [ ] **Testimonios:** la portada muestra tres con la etiqueta "Ejemplo". Reemplazarlos por reales y autorizados, y borrar la etiqueta de cada uno.
+- [ ] **Testimonios:** los tres de la portada son de ejemplo. Reemplazarlos por reales y autorizados.
 - [ ] **Casos resueltos:** la sección está lista pero comentada en `index.html` (buscar `CASOS RESUELTOS`). Completar con casos reales y descomentar.
 - [ ] **Política de privacidad:** borrador. Validar con asesoría legal; completar razón social, CUIT y plazo de conservación.
 - [ ] **Unidad Tarifaria del 1.er trimestre 2027:** cargarla en `assets/js/datos.js` cuando se publique.
 - [ ] **Dictámenes técnicos:** falta toda la descripción del servicio (hoy muestra un aviso).
 - [ ] **PSA:** requisitos detallados para personas físicas y jurídicas (hoy remite a la página oficial).
 - [ ] **Capacitación:** modalidad, sedes y aranceles de los cursos.
-- [ ] **Cobertura nacional:** organismo de control y requisitos de las 22 provincias marcadas "A confirmar". El brief menciona 26 jurisdicciones; el país tiene 24 (23 provincias + CABA): confirmar qué incluye ese número.
+- [ ] **Cobertura nacional:** oculta en `_ocultas/`. Para publicarla: moverla a la raíz, enlazarla en `_partes/header.html` y sumarla a `sitemap.xml`.
 - [ ] **Boletín mensual:** las suscripciones llegan por mail vía Web3Forms. Hay que armar la lista y enviar el boletín (por ejemplo, con Mailchimp o Brevo).
 - [ ] **Semáforo del portal:** hoy es una vista de ejemplo. Para datos reales hace falta un backend con autenticación.
 - [ ] **Dominio:** no hay archivo `CNAME`; el canonical y el sitemap apuntan a `cundari.com.ar`.

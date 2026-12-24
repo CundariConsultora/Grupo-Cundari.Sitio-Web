@@ -62,8 +62,8 @@
       keys.push('pba');
     }
     if (donde.indexOf('otras') > -1) {
-      required.push(item('cobertura-nacional', 'Cada provincia tiene su propio trámite, formularios y plazos.'));
-      keys.push('cobertura-nacional');
+      required.push(item('otras', 'Consultanos: te decimos qué pide esa jurisdicción y si podemos gestionarlo.'));
+      keys.push('otras');
     }
     if (one('armas') === 'si') {
       required.push(item('renar', 'Tu personal va a trabajar con armas: la empresa inscribe el material controlado y cada vigilador armado necesita su CLU vigente.'));
