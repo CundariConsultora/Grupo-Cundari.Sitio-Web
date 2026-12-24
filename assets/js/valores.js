@@ -25,25 +25,11 @@
   var vigente = actual && actual.valor ? actual : null;
   window.CUNDARI_UT = vigente; // la usa la calculadora
 
-  /* Reloj de la portada */
-  var dial = document.querySelector('.dial');
-  if (dial) {
-    var val = dial.querySelector('.dial__value');
-    var left = dial.querySelector('.dial__left');
-    if (vigente) {
-      var total = (fecha(vigente.hasta) - fecha(vigente.desde)) / DAY + 1;
-      var quedan = dias(vigente.hasta);
-      val.textContent = pesos.format(vigente.valor);
-      left.textContent = quedan === 0 ? 'Vence hoy' : quedan === 1 ? 'Vence mañana' : 'Vence en ' + quedan + ' días';
-      dial.querySelector('.dial__until').textContent = 'Vigente hasta el ' + larga.format(fecha(vigente.hasta));
-      requestAnimationFrame(function () { requestAnimationFrame(function () {
-        dial.style.setProperty('--resto', Math.max(1.5, (quedan + 1) / total * 100).toFixed(1));
-      }); });
-    } else {
-      val.textContent = 'En revisión';
-      left.textContent = 'Empezó un nuevo trimestre';
-      dial.querySelector('.dial__until').textContent = 'Estamos confirmando el valor';
-    }
+  /* UT en la portada */
+  var hoyUt = document.querySelector('[data-ut-hoy]');
+  if (hoyUt) {
+    hoyUt.querySelector('.ut-hoy__valor').textContent = vigente ? pesos.format(vigente.valor) : 'en revisión';
+    hoyUt.querySelector('.ut-hoy__plazo').textContent = vigente ? 'Vigente hasta el ' + larga.format(fecha(vigente.hasta)) : 'Estamos confirmando el nuevo valor';
   }
 
   /* Montos calculados en UT: <span data-ut="1000"> */
