@@ -37,7 +37,7 @@
   function item(key, reason) {
     var d = data[key];
     return '<li class="result"><div class="result__head"><h4><a href="' + d.url + '">' + d.title + '</a></h4>' +
-      '<span class="result__role">CUNDARI: ' + d.role + '</span></div><p>' + reason + '</p></li>';
+      '<span class="result__role">Nuestro rol: ' + d.role + '</span></div><p>' + reason + '</p></li>';
   }
 
   form.addEventListener('submit', function (e) {

@@ -6,7 +6,7 @@
 <title>Protección de Datos Personales | Grupo Cundari</title>
 <meta name="description" content="Gestionamos la inscripción de tu empresa de seguridad privada ante la AAIP conforme a la Ley 25.326 de Protección de Datos Personales.">
 <link rel="canonical" href="https://cundari.com.ar/organismos/proteccion-datos.html">
-<meta name="theme-color" content="#1D4A5D">
+<meta name="theme-color" content="#122E39">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Grupo Cundari">
 <meta property="og:locale" content="es_AR">
@@ -23,11 +23,10 @@
 <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Novedades de Grupo Cundari" href="../feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
+<link rel="preload" href="../assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="preload" as="image" media="(min-width: 900px)" imagesrcset="../assets/img/organismos/proteccion-datos-960.webp 960w, ../assets/img/organismos/proteccion-datos-480.webp 480w" imagesizes="(min-width: 1200px) 460px, 40vw" fetchpriority="high">
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
@@ -35,50 +34,41 @@
 
 <header class="site-header">
   <div class="container site-header__bar">
-    <a class="brand" href="../index.html"><img src="../assets/img/logo-nav.png" alt="Grupo Cundari, ir al inicio" width="2400" height="875"></a>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo-positivo.webp" alt="Grupo Cundari, ir al inicio" width="542" height="176"></a>
     <nav class="site-nav" id="site-nav" aria-label="Principal">
       <ul class="site-nav__list">
-      <li>
-        <button class="site-nav__toggle is-current" type="button" aria-expanded="false" aria-controls="menu-servicios">Servicios <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
-        <ul class="site-nav__menu" id="menu-servicios">
-          <li><a href="../index.html#servicios">Todos los servicios</a></li>
-          <li><a href="../organismos/caba.html">CABA</a></li>
-          <li><a href="../organismos/pba.html">PBA</a></li>
-          <li><a href="../organismos/renar.html">RENAR (ex ANMAC)</a></li>
-          <li><a href="../organismos/pna.html">PNA</a></li>
-          <li><a href="../organismos/psa.html">PSA</a></li>
-          <li><a href="../organismos/proteccion-datos.html" aria-current="page">Protección de Datos</a></li>
-          <li><a href="../capacitacion.html">Capacitación</a></li>
-          <li><a href="../dictamenes-tecnicos.html">Dictámenes técnicos</a></li>
-          <li><a href="../cobertura-nacional.html">Cobertura nacional</a></li>
-        </ul>
-      </li>
-      <li>
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-nosotros">Nosotros <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
-        <ul class="site-nav__menu" id="menu-nosotros">
-          <li><a href="../quienes-somos.html">Quiénes somos</a></li>
-          <li><a href="../quienes-somos.html#proceso">Cómo trabajamos</a></li>
-          <li><a href="../quienes-somos.html#elegirnos">Por qué elegirnos</a></li>
-          <li><a href="../quienes-somos.html#equipo">Nuestro equipo</a></li>
-        </ul>
-      </li>
-      <li>
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-recursos">Recursos <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
-        <ul class="site-nav__menu" id="menu-recursos">
-          <li><a href="../diagnostico.html">¿Qué habilitaciones necesito?</a></li>
-          <li><a href="../calendario.html">Calendario de vencimientos</a></li>
-          <li><a href="../aranceles.html">Aranceles y calculadora</a></li>
-          <li><a href="../guia-vigilador.html">Guía para postulantes a vigilador</a></li>
-          <li><a href="../novedades.html">Novedades y boletín</a></li>
-          <li><a href="../faq.html">Preguntas frecuentes</a></li>
-        </ul>
-      </li>
+        <li>
+          <button class="site-nav__toggle is-current" type="button" aria-expanded="false" aria-controls="menu-servicios">Trámites <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="site-nav__menu site-nav__menu--wide" id="menu-servicios">
+            <li><a href="../organismos/caba.html">CABA <span>Empresas, personal y objetivos</span></a></li>
+            <li><a href="../organismos/pba.html">Provincia de Buenos Aires <span>Prestadoras y vigiladores</span></a></li>
+            <li><a href="../organismos/renar.html">RENAR (ex ANMAC) <span>Armas, chalecos y CLU</span></a></li>
+            <li><a href="../organismos/pna.html">Prefectura Naval <span>Puertos y vías navegables</span></a></li>
+            <li><a href="../organismos/psa.html">PSA <span>Aeropuertos</span></a></li>
+            <li><a href="../cobertura-nacional.html">Otras provincias <span>Trámites en todo el país</span></a></li>
+            <li><a href="../organismos/proteccion-datos.html" aria-current="page">Protección de datos <span>Registro ante la AAIP</span></a></li>
+            <li><a href="../capacitacion.html">Capacitación <span>Cursos para vigiladores</span></a></li>
+            <li><a href="../dictamenes-tecnicos.html">Dictámenes técnicos <span>Informes a pedido</span></a></li>
+          </ul>
+        </li>
+        <li><a class="site-nav__link" href="../aranceles.html">Valores y tasas</a></li>
+        <li><a class="site-nav__link" href="../calendario.html">Vencimientos</a></li>
+        <li><a class="site-nav__link" href="../enlaces.html">Links oficiales</a></li>
+        <li><a class="site-nav__link" href="../novedades.html">Novedades</a></li>
+        <li>
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-ayuda">Ayuda <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="site-nav__menu site-nav__menu--end" id="menu-ayuda">
+            <li><a href="../diagnostico.html">¿Qué habilitaciones necesito?</a></li>
+            <li><a href="../faq.html">Preguntas frecuentes</a></li>
+            <li><a href="../guia-vigilador.html">Guía para ser vigilador</a></li>
+            <li><a href="../quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </li>
       </ul>
-      <a class="btn btn--primary btn--block site-nav__mobile-cta" href="../index.html#contacto">Solicitar asesoramiento</a>
+      <a class="btn btn--primary btn--block site-nav__mobile-cta" href="../index.html#contacto">Consultar</a>
     </nav>
     <div class="site-header__actions">
-      <a class="icon-button" href="../login.html" aria-label="Portal de clientes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg></a>
-      <a class="btn btn--primary btn--sm site-header__cta" href="../index.html#contacto">Solicitar asesoramiento</a>
+      <a class="btn btn--primary btn--sm site-header__cta" href="../index.html#contacto">Consultar</a>
       <button class="icon-button menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
     </div>
   </div>
@@ -92,7 +82,7 @@
       <nav aria-label="Ruta de navegación"><ol class="breadcrumb"><li><a href="../index.html">Inicio</a></li><li><a href="../index.html#servicios">Servicios</a></li><li aria-current="page">Protección de Datos</li></ol></nav>
       <h1 id="svc-title">Protección de Datos Personales</h1>
       <p class="svc-hero__lead">Inscripción y cumplimiento de la Ley 25.326 ante la Agencia de Acceso a la Información Pública (AAIP).</p>
-      <dl class="svc-facts"><div><dt>CUNDARI actúa como</dt><dd>Cumplimiento normativo</dd></div><div><dt>Marco normativo</dt><dd>Ley 25.326</dd></div></dl>
+      <dl class="svc-facts"><div><dt>Grupo Cundari actúa como</dt><dd>Cumplimiento normativo</dd></div><div><dt>Marco normativo</dt><dd>Ley 25.326</dd></div></dl>
       <div class="svc-hero__actions">
         <a class="btn btn--primary" href="../index.html?tramite=proteccion-datos#contacto">Solicitar asesoramiento</a>
         <a class="btn btn--on-dark" href="#reparto">Ver qué hacemos y qué necesitás</a>
@@ -117,7 +107,7 @@
       <h2 id="reparto">Qué hacemos nosotros y qué aportás vos</h2>
       <div class="split">
         <div class="split__col">
-          <h3 class="split__title"><span class="owner owner--cundari">CUNDARI</span> Qué gestionamos</h3>
+          <h3 class="split__title"><span class="owner owner--cundari">Grupo Cundari</span> Qué gestionamos</h3>
           <ul class="svc-list">
           <li>Registro de tu empresa como responsable de tratamiento ante la AAIP.</li>
           <li>Declaración de cada base de datos (legajos de personal, clientes, videovigilancia, etc.) con su finalidad y medidas de seguridad.</li>
@@ -228,49 +218,41 @@
 <footer class="site-footer">
   <div class="container">
     <div class="site-footer__top">
-      <img src="../assets/img/logo-footer-blanco.png" alt="Grupo Cundari" width="2400" height="875" loading="lazy">
-      <p>Especialistas en asesoramiento y gestión de seguridad privada en Argentina.</p>
+      <img src="../assets/img/logo-negativo.webp" alt="Grupo Cundari" width="542" height="176" loading="lazy">
+      <p>Consultoría y gestión en seguridad privada: CABA, Provincia de Buenos Aires, Prefectura Naval, RENAR y todo el país.</p>
     </div>
     <div class="site-footer__grid">
-      <nav aria-labelledby="f-cundari">
-        <h2 class="site-footer__title" id="f-cundari">CUNDARI</h2>
-        <ul class="site-footer__list">
-          <li><a href="../index.html">Inicio</a></li>
-          <li><a href="../index.html#servicios">Servicios</a></li>
-          <li><a href="../index.html#organismos">Organismos</a></li>
-          <li><a href="../quienes-somos.html">Quiénes somos</a></li>
-          <li><a href="../index.html#clientes">Clientes</a></li>
-          <li><a href="../novedades.html">Novedades</a></li>
-        </ul>
-      </nav>
       <nav aria-labelledby="f-servicios">
-        <h2 class="site-footer__title" id="f-servicios">Servicios</h2>
+        <h2 class="site-footer__title" id="f-servicios">Trámites</h2>
         <ul class="site-footer__list">
-          <li><a href="../index.html#servicios">Habilitación de empresas de seguridad</a></li>
+          <li><a href="../organismos/caba.html">CABA</a></li>
+          <li><a href="../organismos/pba.html">Provincia de Buenos Aires</a></li>
           <li><a href="../organismos/renar.html">RENAR (ex ANMAC)</a></li>
-          <li><a href="../organismos/pna.html">Habilitación PNA</a></li>
-          <li><a href="../organismos/psa.html">Habilitación PSA</a></li>
-          <li><a href="../organismos/proteccion-datos.html">Protección de datos personales</a></li>
-          <li><a href="../capacitacion.html">Capacitación</a></li>
-          <li><a href="../cobertura-nacional.html">Cobertura nacional</a></li>
+          <li><a href="../organismos/pna.html">Prefectura Naval</a></li>
+          <li><a href="../organismos/psa.html">PSA</a></li>
+          <li><a href="../organismos/proteccion-datos.html">Protección de datos</a></li>
+          <li><a href="../cobertura-nacional.html">Otras provincias</a></li>
         </ul>
       </nav>
-      <nav aria-labelledby="f-herramientas">
-        <h2 class="site-footer__title" id="f-herramientas">Herramientas</h2>
+      <nav aria-labelledby="f-info">
+        <h2 class="site-footer__title" id="f-info">Información útil</h2>
         <ul class="site-footer__list">
+          <li><a href="../aranceles.html">Valores y tasas</a></li>
+          <li><a href="../calendario.html">Vencimientos</a></li>
+          <li><a href="../enlaces.html">Links oficiales</a></li>
+          <li><a href="../novedades.html">Novedades</a></li>
           <li><a href="../diagnostico.html">¿Qué habilitaciones necesito?</a></li>
-          <li><a href="../calendario.html">Calendario de vencimientos</a></li>
-          <li><a href="../aranceles.html#calculadora">Calculadora de aranceles</a></li>
-          <li><a href="../guia-vigilador.html">Guía para postulantes</a></li>
-          <li><a href="../novedades.html#boletin">Boletín mensual</a></li>
           <li><a href="../faq.html">Preguntas frecuentes</a></li>
         </ul>
       </nav>
-      <nav aria-labelledby="f-legal">
-        <h2 class="site-footer__title" id="f-legal">Legal</h2>
+      <nav aria-labelledby="f-grupo">
+        <h2 class="site-footer__title" id="f-grupo">Grupo Cundari</h2>
         <ul class="site-footer__list">
+          <li><a href="../quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="../capacitacion.html">Capacitación</a></li>
+          <li><a href="../guia-vigilador.html">Guía para ser vigilador</a></li>
+          <li><a href="../login.html">Portal de clientes</a></li>
           <li><a href="../privacidad.html">Política de privacidad</a></li>
-          <li><a href="https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790" target="_blank" rel="noopener">Ley Nacional de Protección de Datos<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
         </ul>
       </nav>
       <div>
@@ -279,13 +261,13 @@
           <ul class="site-footer__list">
             <li><a href="mailto:info@cundari.com.ar">info@cundari.com.ar</a></li>
             <li><a href="tel:+5491141416053">+54 9 11 4141-6053</a></li>
-            <li>Buenos Aires, Argentina</li>
+            <li>Ciudad Autónoma de Buenos Aires</li>
           </ul>
         </address>
       </div>
     </div>
     <div class="site-footer__bottom">
-      <p>© 2026 Grupo Cundari. Todos los derechos reservados.</p>
+      <p>© 2026 Grupo Cundari. Sitio informativo privado, no pertenece a ningún organismo público.</p>
       <a href="../baja.html">Darse de baja de nuestras comunicaciones</a>
     </div>
   </div>

@@ -1,8 +1,8 @@
-/* CUNDARI — comportamiento del sitio. Sin dependencias. */
+/* Grupo Cundari — comportamiento del sitio. Sin dependencias. */
 (function () {
   'use strict';
 
-  var desktop = window.matchMedia('(min-width: 900px)');
+  var desktop = window.matchMedia('(min-width: 1100px)');
 
   /* ---------------------------------------------------------------------
      Navegación: menú mobile + submenús (patrón "disclosure")
@@ -201,33 +201,11 @@
   }
 
   /* ---------------------------------------------------------------------
-     Fechas: cuenta regresiva del calendario y semáforo de vencimientos
+     Semáforo de vencimientos (vista de ejemplo del portal)
      --------------------------------------------------------------------- */
   var DAY = 86400000;
   var today = new Date(); today.setHours(0, 0, 0, 0);
-  function daysUntil(iso) {
-    var p = iso.split('-');
-    return Math.round((new Date(+p[0], p[1] - 1, +p[2]) - today) / DAY);
-  }
   function plural(n, s, p) { return n + ' ' + (n === 1 ? s : p); }
-
-  var upcoming = document.getElementById('cal-upcoming');
-  if (upcoming) {
-    var past = document.getElementById('cal-past');
-    Array.prototype.slice.call(upcoming.querySelectorAll('.cal-item')).forEach(function (li) {
-      var n = daysUntil(li.getAttribute('data-date'));
-      var status = li.querySelector('.cal-item__status');
-      if (n < 0) {
-        status.textContent = 'Fecha cumplida';
-        li.classList.add('is-past');
-        past.insertBefore(li, past.firstChild);
-      } else {
-        status.textContent = n === 0 ? 'Hoy' : 'Faltan ' + plural(n, 'día', 'días');
-        if (n <= 30) li.classList.add('is-soon');
-      }
-    });
-    document.getElementById('cal-past-wrap').hidden = !past.children.length;
-  }
 
   var fmtDate = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'short', year: 'numeric' });
   document.querySelectorAll('tr[data-offset]').forEach(function (tr) {

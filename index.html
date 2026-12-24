@@ -6,7 +6,7 @@
 <title>Grupo Cundari | Habilitaciones de seguridad privada en Argentina</title>
 <meta name="description" content="Asesoramiento y gestión integral en habilitaciones de seguridad privada ante CABA, PBA, RENAR (ex ANMAC), PNA y la AAIP. Más de 15 años de trayectoria.">
 <link rel="canonical" href="https://cundari.com.ar/">
-<meta name="theme-color" content="#1D4A5D">
+<meta name="theme-color" content="#122E39">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Grupo Cundari">
 <meta property="og:locale" content="es_AR">
@@ -23,11 +23,8 @@
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Novedades de Grupo Cundari" href="feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
+<link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
-<link rel="preload" as="image" href="assets/img/hero-960.webp" media="(min-width: 900px)" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,6 +48,7 @@
   }
 }
 </script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 
@@ -58,50 +56,41 @@
 
 <header class="site-header">
   <div class="container site-header__bar">
-    <a class="brand" href="index.html"><img src="assets/img/logo-nav.png" alt="Grupo Cundari, ir al inicio" width="2400" height="875"></a>
+    <a class="brand" href="index.html"><img src="assets/img/logo-positivo.webp" alt="Grupo Cundari, ir al inicio" width="542" height="176"></a>
     <nav class="site-nav" id="site-nav" aria-label="Principal">
       <ul class="site-nav__list">
-      <li>
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-servicios">Servicios <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
-        <ul class="site-nav__menu" id="menu-servicios">
-          <li><a href="#servicios">Todos los servicios</a></li>
-          <li><a href="organismos/caba.html">CABA</a></li>
-          <li><a href="organismos/pba.html">PBA</a></li>
-          <li><a href="organismos/renar.html">RENAR (ex ANMAC)</a></li>
-          <li><a href="organismos/pna.html">PNA</a></li>
-          <li><a href="organismos/psa.html">PSA</a></li>
-          <li><a href="organismos/proteccion-datos.html">Protección de Datos</a></li>
-          <li><a href="capacitacion.html">Capacitación</a></li>
-          <li><a href="dictamenes-tecnicos.html">Dictámenes técnicos</a></li>
-          <li><a href="cobertura-nacional.html">Cobertura nacional</a></li>
-        </ul>
-      </li>
-      <li>
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-nosotros">Nosotros <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
-        <ul class="site-nav__menu" id="menu-nosotros">
-          <li><a href="quienes-somos.html">Quiénes somos</a></li>
-          <li><a href="quienes-somos.html#proceso">Cómo trabajamos</a></li>
-          <li><a href="quienes-somos.html#elegirnos">Por qué elegirnos</a></li>
-          <li><a href="quienes-somos.html#equipo">Nuestro equipo</a></li>
-        </ul>
-      </li>
-      <li>
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-recursos">Recursos <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
-        <ul class="site-nav__menu" id="menu-recursos">
-          <li><a href="diagnostico.html">¿Qué habilitaciones necesito?</a></li>
-          <li><a href="calendario.html">Calendario de vencimientos</a></li>
-          <li><a href="aranceles.html">Aranceles y calculadora</a></li>
-          <li><a href="guia-vigilador.html">Guía para postulantes a vigilador</a></li>
-          <li><a href="novedades.html">Novedades y boletín</a></li>
-          <li><a href="faq.html">Preguntas frecuentes</a></li>
-        </ul>
-      </li>
+        <li>
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-servicios">Trámites <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="site-nav__menu site-nav__menu--wide" id="menu-servicios">
+            <li><a href="organismos/caba.html">CABA <span>Empresas, personal y objetivos</span></a></li>
+            <li><a href="organismos/pba.html">Provincia de Buenos Aires <span>Prestadoras y vigiladores</span></a></li>
+            <li><a href="organismos/renar.html">RENAR (ex ANMAC) <span>Armas, chalecos y CLU</span></a></li>
+            <li><a href="organismos/pna.html">Prefectura Naval <span>Puertos y vías navegables</span></a></li>
+            <li><a href="organismos/psa.html">PSA <span>Aeropuertos</span></a></li>
+            <li><a href="cobertura-nacional.html">Otras provincias <span>Trámites en todo el país</span></a></li>
+            <li><a href="organismos/proteccion-datos.html">Protección de datos <span>Registro ante la AAIP</span></a></li>
+            <li><a href="capacitacion.html">Capacitación <span>Cursos para vigiladores</span></a></li>
+            <li><a href="dictamenes-tecnicos.html">Dictámenes técnicos <span>Informes a pedido</span></a></li>
+          </ul>
+        </li>
+        <li><a class="site-nav__link" href="aranceles.html">Valores y tasas</a></li>
+        <li><a class="site-nav__link" href="calendario.html">Vencimientos</a></li>
+        <li><a class="site-nav__link" href="enlaces.html">Links oficiales</a></li>
+        <li><a class="site-nav__link" href="novedades.html">Novedades</a></li>
+        <li>
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-ayuda">Ayuda <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="site-nav__menu site-nav__menu--end" id="menu-ayuda">
+            <li><a href="diagnostico.html">¿Qué habilitaciones necesito?</a></li>
+            <li><a href="faq.html">Preguntas frecuentes</a></li>
+            <li><a href="guia-vigilador.html">Guía para ser vigilador</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          </ul>
+        </li>
       </ul>
-      <a class="btn btn--primary btn--block site-nav__mobile-cta" href="#contacto">Solicitar asesoramiento</a>
+      <a class="btn btn--primary btn--block site-nav__mobile-cta" href="index.html#contacto">Consultar</a>
     </nav>
     <div class="site-header__actions">
-      <a class="icon-button" href="login.html" aria-label="Portal de clientes"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg></a>
-      <a class="btn btn--primary btn--sm site-header__cta" href="#contacto">Solicitar asesoramiento</a>
+      <a class="btn btn--primary btn--sm site-header__cta" href="index.html#contacto">Consultar</a>
       <button class="icon-button menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
     </div>
   </div>
@@ -112,140 +101,102 @@
 <section class="hero on-dark" aria-labelledby="hero-title">
   <div class="container hero__grid">
     <div>
-      <p class="hero__kicker">Especialistas en habilitaciones de seguridad privada</p>
-      <h1 id="hero-title">Asesoramiento y gestión integral en seguridad privada</h1>
-      <p class="hero__lead">En Grupo Cundari acompañamos a empresas de seguridad, agencias de vigilancia y particulares en habilitaciones, trámites ante organismos de control y cumplimiento normativo en todo el país.</p>
+      <h1 id="hero-title">Habilitamos tu empresa de seguridad y cuidamos que siga habilitada</h1>
+      <p class="hero__lead">Hacemos los trámites de seguridad física y electrónica ante CABA, Provincia, RENAR, Prefectura y PSA. Hace más de 15 años que nos dedicamos solo a esto.</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#contacto">Solicitar asesoramiento</a>
-        <a class="btn btn--on-dark" href="#servicios">Ver servicios</a>
+        <a class="btn btn--primary" href="#contacto">Consultar por mi trámite</a>
+        <a class="btn btn--on-dark" href="diagnostico.html">Ver qué habilitaciones necesito</a>
       </div>
-      <dl class="hero__facts">
-        <div><dt>años de trayectoria</dt><dd>+15</dd></div>
-        <div><dt>asesoramiento integral</dt><dd>360°</dd></div>
+    </div>
+    <div class="dial" role="group" aria-label="Unidad Tarifaria de CABA vigente">
+      <svg viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+        <defs><radialGradient id="cobre" gradientUnits="userSpaceOnUse" cx="160" cy="160" r="158"><stop offset=".83" stop-color="#F0BE9C"/><stop offset="1" stop-color="#B87048"/></radialGradient></defs>
+        <circle class="dial__track" cx="160" cy="160" r="145"/>
+        <circle class="dial__arc" cx="160" cy="160" r="145" pathLength="100"/>
+        <circle class="dial__core" cx="160" cy="160" r="118"/>
+      </svg>
+      <div class="dial__text">
+        <span class="dial__label">Unidad Tarifaria de CABA</span>
+        <strong class="dial__value">Ver valor</strong>
+        <span class="dial__left"></span>
+        <span class="dial__label dial__until">Se actualiza cada trimestre</span>
+        <a class="dial__link" href="aranceles.html">Calcular mi tasa</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="today" aria-labelledby="today-title">
+  <div class="container">
+    <div class="today__panel">
+      <div class="today__head">
+        <h2 id="today-title">Valores que más nos consultan</h2>
+        <a class="text-link" href="aranceles.html">Ver todos los valores y tasas</a>
+      </div>
+      <dl class="today__list">
+@@VALORES@@
       </dl>
     </div>
-    <picture class="hero__photo">
-      <source media="(min-width: 900px)" srcset="assets/img/hero-960.webp 960w, assets/img/hero-480.webp 480w" sizes="(min-width: 1200px) 440px, 38vw">
-      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="El Obelisco y la avenida 9 de Julio, en la Ciudad de Buenos Aires" width="960" height="1200" fetchpriority="high">
-    </picture>
   </div>
 </section>
 
 <section class="section" id="servicios" aria-labelledby="servicios-title">
   <div class="container">
     <div class="section-head">
-      <h2 id="servicios-title">Nuestros servicios</h2>
-      <p>Actuamos como Director Técnico y Responsable Técnico en CABA, Jefe de Seguridad en PBA, Director Técnico ante la PNA y Mandatario ante RENAR, gestionando de punta a punta la habilitación de tu empresa de seguridad privada.</p>
+      <h2 id="servicios-title">¿Qué trámite necesitás?</h2>
+      <p>Cada lugar y cada actividad tienen su propia habilitación. Entrá a la tuya para ver requisitos, pasos, tasas y qué parte hacemos nosotros.</p>
     </div>
-    <ul class="register" id="organismos" aria-label="Servicios por organismo">
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="organismos/caba.html">Habilitación en CABA</a></h3>
-            <p>Designación del Director Técnico para seguridad física y del Responsable Técnico para seguridad electrónica, y habilitación integral ante la Dirección General de Seguridad Privada y Custodia de Bienes.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Director Técnico / Responsable Técnico</dd></div><div><dt>Marco normativo</dt><dd>Ley 5688, Libro VI</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"/><circle cx="12" cy="8" r="2"/><path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="organismos/pba.html">Habilitación en PBA</a></h3>
-            <p>Habilitación de tu empresa y designación del Jefe de Seguridad ante la Dirección Provincial para la Gestión de la Seguridad Privada.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Jefe de Seguridad</dd></div><div><dt>Marco normativo</dt><dd>Ley 12.297</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/><path d="m7.9 7.9 2.7 2.7"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/><path d="m13.4 10.6 2.7-2.7"/><circle cx="7.5" cy="16.5" r=".5" fill="currentColor"/><path d="m7.9 16.1 2.7-2.7"/><circle cx="16.5" cy="16.5" r=".5" fill="currentColor"/><path d="m13.4 13.4 2.7 2.7"/><circle cx="12" cy="12" r="2"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="organismos/renar.html">Material registrado ante RENAR (ex ANMAC)</a></h3>
-            <p>Actuamos como Mandatario de tu empresa para la inscripción y renovación de material registrado: armas de fuego, chalecos antibalas, CLU y portaciones.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Mandatario</dd></div><div><dt>Trámite</dt><dd>100% digital, plataforma MiRENAR</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6v16"/><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1"/><path d="M9 11h6"/><circle cx="12" cy="4" r="2"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="organismos/pna.html">Habilitación ante PNA</a></h3>
-            <p>Designación del Director Técnico y gestión integral de la habilitación ante la Prefectura Naval Argentina para agencias de vigilancia privada.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Director Técnico</dd></div><div><dt>Marco normativo</dt><dd>Ordenanza N.º 1/94 (DPSJ)</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="organismos/psa.html">Habilitación ante PSA</a></h3>
-            <p>Habilitación obligatoria ante la Policía de Seguridad Aeroportuaria para prestar servicios de seguridad privada en el ámbito aeroportuario.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Gestión de la habilitación</dd></div><div><dt>Marco normativo</dt><dd>Reglamento de Seguridad Privada Aeroportuaria (t.o. 2010)</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="organismos/proteccion-datos.html">Protección de datos personales</a></h3>
-            <p>Inscripción y cumplimiento de la Ley Nacional de Protección de Datos Personales para empresas de seguridad.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Cumplimiento normativo</dd></div><div><dt>Marco normativo</dt><dd>Ley 25.326</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="capacitacion.html">Capacitación y cursos</a></h3>
-            <p>Gestión de cursos iniciales y de actualización para vigiladores con y sin armas, directores técnicos y supervisores.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Gestión de cursos</dd></div><div><dt>Destinatarios</dt><dd>Vigiladores, directores técnicos y supervisores</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-        <li class="register__row register__row--link">
-          <div class="register__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg></div>
-          <div class="register__main">
-            <h3><a class="stretched-link" href="cobertura-nacional.html">Cobertura nacional</a></h3>
-            <p>Habilitaciones en otras provincias. Cada jurisdicción tiene su propio trámite, formularios y plazos.</p>
-          </div>
-          <dl class="register__meta"><div><dt>Nuestro rol</dt><dd>Gestión ante cada jurisdicción</dd></div><div><dt>Alcance</dt><dd>Todas las jurisdicciones</dd></div></dl>
-          <span class="register__more" aria-hidden="true">Ver detalle</span>
-        </li>
-    </ul>
+    <div class="finder" id="organismos">
+      <div>
+        <h3>Según dónde vas a trabajar</h3>
+        <ul class="finder__list">
+          <li><a href="organismos/caba.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg><strong>Ciudad de Buenos Aires</strong><span>Empresas, vigiladores, técnicos y objetivos. Somos tu Director Técnico o Responsable Técnico.</span></a></li>
+          <li><a href="organismos/pba.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"/><circle cx="12" cy="8" r="2"/><path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712"/></svg><strong>Provincia de Buenos Aires</strong><span>Prestadoras y personal por Ley 12.297. Somos tu Jefe de Seguridad.</span></a></li>
+          <li><a href="organismos/pna.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6v16"/><path d="m19 13 2-1a9 9 0 0 1-18 0l2 1"/><path d="M9 11h6"/><circle cx="12" cy="4" r="2"/></svg><strong>Puertos y vías navegables</strong><span>Habilitación ante Prefectura Naval, con Director Técnico.</span></a></li>
+          <li><a href="organismos/psa.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg><strong>Aeropuertos</strong><span>Habilitación ante la Policía de Seguridad Aeroportuaria.</span></a></li>
+          <li><a href="cobertura-nacional.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg><strong>Otras provincias</strong><span>El trámite, los formularios y los plazos de cada jurisdicción.</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Según lo que tu empresa usa o hace</h3>
+        <ul class="finder__list">
+          <li><a href="organismos/renar.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/><path d="m7.9 7.9 2.7 2.7"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/><path d="m13.4 10.6 2.7-2.7"/><circle cx="7.5" cy="16.5" r=".5" fill="currentColor"/><path d="m7.9 16.1 2.7-2.7"/><circle cx="16.5" cy="16.5" r=".5" fill="currentColor"/><path d="m13.4 13.4 2.7 2.7"/><circle cx="12" cy="12" r="2"/></svg><strong>Armas, chalecos y CLU</strong><span>Trámites ante RENAR (ex ANMAC). Actuamos como tu mandatario.</span></a></li>
+          <li><a href="organismos/proteccion-datos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><strong>Cámaras, legajos y datos personales</strong><span>Inscripción de bases ante la AAIP por Ley 25.326.</span></a></li>
+          <li><a href="capacitacion.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><strong>Cursos para tu personal</strong><span>Iniciales y de actualización, con y sin armas.</span></a></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="section section--alt" id="herramientas" aria-labelledby="herramientas-title">
+<section class="section section--alt" aria-labelledby="fechas-title">
+  <div class="container agenda">
+    <div>
+      <h2 id="fechas-title">Próximos vencimientos</h2>
+      <ol class="cal-list" id="home-fechas"><li><a class="text-link" href="calendario.html">Ver el calendario</a></li></ol>
+      <div class="section-foot"><a class="btn btn--tertiary" href="calendario.html">Ver todas las fechas y plazos</a></div>
+    </div>
+    <div id="novedades">
+      <h2>Últimas novedades</h2>
+      <ul class="news-list">
+@@NOVEDADES@@
+      </ul>
+      <div class="section-foot"><a class="btn btn--tertiary" href="novedades.html">Ver todas las novedades</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="links-title">
   <div class="container">
     <div class="section-head">
-      <h2 id="herramientas-title">Herramientas para tu empresa</h2>
-      <p>Recursos gratuitos para entender qué necesitás y no perder ningún vencimiento.</p>
+      <h2 id="links-title">Páginas oficiales</h2>
+      <p>Los accesos directos a cada organismo. <a class="text-link" href="enlaces.html">Ver todos los links</a></p>
     </div>
-    <ul class="tools">
-      <li class="card card--link tool">
-        <span class="tool__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
-        <h3><a class="stretched-link" href="diagnostico.html">¿Qué habilitaciones necesito?</a></h3>
-        <p>Respondé 7 preguntas y obtené la lista de habilitaciones que le corresponden a tu empresa.</p>
-      </li>
-      <li class="card card--link tool">
-        <span class="tool__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v3"/><path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"/><path d="M3 9h5.859"/><path d="M8 2v3"/><circle cx="16" cy="16" r="6"/></svg></span>
-        <h3><a class="stretched-link" href="calendario.html">Calendario de vencimientos</a></h3>
-        <p>Fechas límite y plazos de cada organismo en un solo lugar, con su fuente oficial.</p>
-      </li>
-      <li class="card card--link tool">
-        <span class="tool__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span>
-        <h3><a class="stretched-link" href="aranceles.html#calculadora">Calculadora de aranceles</a></h3>
-        <p>Convertí Unidades Tarifarias a pesos y sumá los valores de referencia de tu trámite.</p>
-      </li>
-      <li class="card card--link tool">
-        <span class="tool__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m16 11 2 2 4-4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></span>
-        <h3><a class="stretched-link" href="guia-vigilador.html">Guía para postulantes a vigilador</a></h3>
-        <p>Los requisitos para trabajar como vigilador, lista para compartir con tus postulantes.</p>
-      </li>
-    </ul>
+@@LINKS@@
   </div>
 </section>
 
-<section class="section" aria-labelledby="nosotros-title">
+<section class="section section--alt" aria-labelledby="nosotros-title">
   <div class="container about-band">
     <div>
       <h2 id="nosotros-title">Quiénes somos</h2>
@@ -263,7 +214,7 @@
   </div>
 </section>
 
-<section class="section section--alt" id="clientes" aria-labelledby="clientes-title">
+<section class="section" id="clientes" aria-labelledby="clientes-title">
   <div class="container">
     <div class="section-head">
       <h2 id="clientes-title">Empresas que confían en nosotros</h2>
@@ -282,33 +233,6 @@
         <li><img src="assets/img/clients/segelgadol.png" alt="Segel Gadol SRL" width="204" height="68" loading="lazy"></li>
         <li><img src="assets/img/clients/proguard.png" alt="Proguard SRL" width="223" height="96" loading="lazy"></li>
     </ul>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="testimonios-title">
-  <!-- TESTIMONIOS DE EJEMPLO: reemplazar por comentarios reales de clientes, con su autorización. -->
-  <div class="container">
-    <div class="section-head">
-      <h2 id="testimonios-title">Lo que dicen nuestros clientes</h2>
-      <p>Empresas de seguridad que confiaron en nuestra gestión.</p>
-    </div>
-    <div class="quotes" role="region" aria-label="Testimonios" tabindex="0">
-        <figure class="card quote">
-          <p class="rating"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">Calificación: 5 de 5</span></p>
-          <blockquote><p>“El equipo entendió perfectamente mis necesidades. El resultado superó todas mis expectativas. Altamente recomendado.”</p></blockquote>
-          <figcaption><strong>María García</strong><span>Gerente de Operaciones, empresa de vigilancia</span></figcaption>
-        </figure>
-        <figure class="card quote">
-          <p class="rating"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">Calificación: 5 de 5</span></p>
-          <blockquote><p>“El relevamiento inicial nos permitió entender exactamente qué necesitábamos antes de invertir tiempo y dinero.”</p></blockquote>
-          <figcaption><strong>Juan Rodríguez</strong><span>Director Técnico, agencia de custodia</span></figcaption>
-        </figure>
-        <figure class="card quote">
-          <p class="rating"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">Calificación: 5 de 5</span></p>
-          <blockquote><p>“Profesionales y con muy buena comunicación durante todo el proceso de habilitación ante PNA.”</p></blockquote>
-          <figcaption><strong>Sofía López</strong><span>Titular, empresa de seguridad portuaria</span></figcaption>
-        </figure>
-    </div>
   </div>
 </section>
 
@@ -339,54 +263,7 @@
 </section>
 -->
 
-<section class="section section--alt" id="novedades" aria-labelledby="novedades-title">
-  <div class="container">
-    <div class="section-head">
-      <h2 id="novedades-title">Novedades</h2>
-      <p>Normativa, guías y novedades del sector de la seguridad privada.</p>
-    </div>
-    <div class="news">
-      <article class="card card--link news-lead">
-        <div class="news-emblem"><img src="assets/img/novedades/caba-128.png" alt="" width="128" height="42" loading="lazy"></div>
-        <div class="tags"><span class="tag">CABA</span><span class="tag">Normativa</span></div>
-        <h3><a class="stretched-link" href="novedades.html#n1">Nuevas herramientas para agilizar el alta de vigiladores sin arma en CABA</a></h3>
-        <p>La DGSPCB incorporó el Programa SecundarT y el Alta Temprana Web para acelerar la habilitación de personal.</p>
-        <p class="meta">2026</p>
-      </article>
-      <div>
-        <ul class="news-list">
-          <li>
-            <h3><a class="stretched-link" href="novedades.html#n2">RENAR elimina la renovación periódica de la CLU para fuerzas en actividad</a></h3>
-            <div class="row-meta"><span class="tag">RENAR</span><span class="meta">Julio 2025</span></div>
-          </li>
-          <li>
-            <h3><a class="stretched-link" href="novedades.html#n3">Actualización de tasas para empresas de seguridad privada en la Provincia</a></h3>
-            <div class="row-meta"><span class="tag">PBA</span><span class="tag">Tasas</span><span class="meta">Abril 2025</span></div>
-          </li>
-          <li>
-            <h3><a class="stretched-link" href="novedades.html#n4">¿Qué es el CLU y quién debe tramitarlo?</a></h3>
-            <div class="row-meta"><span class="tag">Guía</span><span class="meta">Actualizado agosto 2026</span></div>
-          </li>
-          <li>
-            <h3><a class="stretched-link" href="novedades.html#n5">Renovar a tiempo: por qué es clave para tu empresa</a></h3>
-            <div class="row-meta"><span class="tag">Normativa</span><span class="meta">Actualizado agosto 2026</span></div>
-          </li>
-          <li>
-            <h3><a class="stretched-link" href="novedades.html#n6">Seguridad física vs. electrónica: requisitos ante los organismos de control</a></h3>
-            <div class="row-meta"><span class="tag">Guía</span><span class="meta">Actualizado agosto 2026</span></div>
-          </li>
-          <li>
-            <h3><a class="stretched-link" href="novedades.html#n7">¿Tu empresa está alcanzada por la Ley 25.326?</a></h3>
-            <div class="row-meta"><span class="tag">Protección de datos</span><span class="meta">Actualizado agosto 2026</span></div>
-          </li>
-        </ul>
-        <div class="section-foot"><a class="btn btn--tertiary" href="novedades.html">Ver todas las novedades</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="contacto" aria-labelledby="contacto-title">
+<section class="section section--alt" id="contacto" aria-labelledby="contacto-title">
   <div class="container contact">
     <div class="contact__intro">
       <h2 id="contacto-title">¿Necesitás habilitar tu empresa de seguridad?</h2>
@@ -401,7 +278,7 @@
           data-success="¡Gracias! Tu consulta fue enviada. Te vamos a contactar a la brevedad."
           data-error="No pudimos enviar tu consulta. Escribinos directamente a info@cundari.com.ar o llamanos al +54 9 11 4141-6053.">
       <input type="hidden" name="access_key" value="2154fe27-d163-4656-a463-908c695f9c7f">
-      <input type="hidden" name="subject" value="Nueva consulta desde el sitio web de CUNDARI">
+      <input type="hidden" name="subject" value="Nueva consulta desde el sitio web de Grupo Cundari">
       <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
       <div class="field">
         <label for="contact-name">Nombre y apellido</label>
@@ -446,49 +323,41 @@
 <footer class="site-footer">
   <div class="container">
     <div class="site-footer__top">
-      <img src="assets/img/logo-footer-blanco.png" alt="Grupo Cundari" width="2400" height="875" loading="lazy">
-      <p>Especialistas en asesoramiento y gestión de seguridad privada en Argentina.</p>
+      <img src="assets/img/logo-negativo.webp" alt="Grupo Cundari" width="542" height="176" loading="lazy">
+      <p>Consultoría y gestión en seguridad privada: CABA, Provincia de Buenos Aires, Prefectura Naval, RENAR y todo el país.</p>
     </div>
     <div class="site-footer__grid">
-      <nav aria-labelledby="f-cundari">
-        <h2 class="site-footer__title" id="f-cundari">CUNDARI</h2>
-        <ul class="site-footer__list">
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#organismos">Organismos</a></li>
-          <li><a href="quienes-somos.html">Quiénes somos</a></li>
-          <li><a href="#clientes">Clientes</a></li>
-          <li><a href="novedades.html">Novedades</a></li>
-        </ul>
-      </nav>
       <nav aria-labelledby="f-servicios">
-        <h2 class="site-footer__title" id="f-servicios">Servicios</h2>
+        <h2 class="site-footer__title" id="f-servicios">Trámites</h2>
         <ul class="site-footer__list">
-          <li><a href="#servicios">Habilitación de empresas de seguridad</a></li>
+          <li><a href="organismos/caba.html">CABA</a></li>
+          <li><a href="organismos/pba.html">Provincia de Buenos Aires</a></li>
           <li><a href="organismos/renar.html">RENAR (ex ANMAC)</a></li>
-          <li><a href="organismos/pna.html">Habilitación PNA</a></li>
-          <li><a href="organismos/psa.html">Habilitación PSA</a></li>
-          <li><a href="organismos/proteccion-datos.html">Protección de datos personales</a></li>
-          <li><a href="capacitacion.html">Capacitación</a></li>
-          <li><a href="cobertura-nacional.html">Cobertura nacional</a></li>
+          <li><a href="organismos/pna.html">Prefectura Naval</a></li>
+          <li><a href="organismos/psa.html">PSA</a></li>
+          <li><a href="organismos/proteccion-datos.html">Protección de datos</a></li>
+          <li><a href="cobertura-nacional.html">Otras provincias</a></li>
         </ul>
       </nav>
-      <nav aria-labelledby="f-herramientas">
-        <h2 class="site-footer__title" id="f-herramientas">Herramientas</h2>
+      <nav aria-labelledby="f-info">
+        <h2 class="site-footer__title" id="f-info">Información útil</h2>
         <ul class="site-footer__list">
+          <li><a href="aranceles.html">Valores y tasas</a></li>
+          <li><a href="calendario.html">Vencimientos</a></li>
+          <li><a href="enlaces.html">Links oficiales</a></li>
+          <li><a href="novedades.html">Novedades</a></li>
           <li><a href="diagnostico.html">¿Qué habilitaciones necesito?</a></li>
-          <li><a href="calendario.html">Calendario de vencimientos</a></li>
-          <li><a href="aranceles.html#calculadora">Calculadora de aranceles</a></li>
-          <li><a href="guia-vigilador.html">Guía para postulantes</a></li>
-          <li><a href="novedades.html#boletin">Boletín mensual</a></li>
           <li><a href="faq.html">Preguntas frecuentes</a></li>
         </ul>
       </nav>
-      <nav aria-labelledby="f-legal">
-        <h2 class="site-footer__title" id="f-legal">Legal</h2>
+      <nav aria-labelledby="f-grupo">
+        <h2 class="site-footer__title" id="f-grupo">Grupo Cundari</h2>
         <ul class="site-footer__list">
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="capacitacion.html">Capacitación</a></li>
+          <li><a href="guia-vigilador.html">Guía para ser vigilador</a></li>
+          <li><a href="login.html">Portal de clientes</a></li>
           <li><a href="privacidad.html">Política de privacidad</a></li>
-          <li><a href="https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790" target="_blank" rel="noopener">Ley Nacional de Protección de Datos<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
         </ul>
       </nav>
       <div>
@@ -497,13 +366,13 @@
           <ul class="site-footer__list">
             <li><a href="mailto:info@cundari.com.ar">info@cundari.com.ar</a></li>
             <li><a href="tel:+5491141416053">+54 9 11 4141-6053</a></li>
-            <li>Buenos Aires, Argentina</li>
+            <li>Ciudad Autónoma de Buenos Aires</li>
           </ul>
         </address>
       </div>
     </div>
     <div class="site-footer__bottom">
-      <p>© 2026 Grupo Cundari. Todos los derechos reservados.</p>
+      <p>© 2026 Grupo Cundari. Sitio informativo privado, no pertenece a ningún organismo público.</p>
       <a href="baja.html">Darse de baja de nuestras comunicaciones</a>
     </div>
   </div>
@@ -539,6 +408,8 @@
   </div>
 </aside>
 
+<script src="assets/js/datos.js" defer></script>
+<script src="assets/js/valores.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
