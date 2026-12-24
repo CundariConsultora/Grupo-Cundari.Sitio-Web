@@ -103,22 +103,25 @@
 
 <p class="rebrand"><span class="container">Desde el 1 de enero de 2027, CUNDARI Consultoría &amp; Gestión es <strong>Grupo Cundari</strong>. <a href="quienes-somos.html#marca">Conocé el cambio</a></span></p>
 
-<section class="hero on-dark" aria-labelledby="hero-title">
-  <picture class="hero__photo">
-    <source media="(min-width: 700px)" srcset="assets/img/portada-1100.webp 1100w, assets/img/portada-1760.webp 1760w" sizes="100vw">
-    <img src="assets/img/hero-960.webp" alt="" width="960" height="1200" fetchpriority="high">
-  </picture>
+<section class="hero" aria-labelledby="hero-title">
   <div class="container hero__grid">
-    <div>
-      <h1 id="hero-title">Somos Grupo Cundari</h1>
-      <p class="hero__claim">Consultoría, gestión y asesoramiento para empresas de seguridad privada</p>
-      <p class="hero__lead">Vos ocupate de tu empresa. Nosotros nos encargamos de habilitarla y de que siga al día ante CABA, Provincia, RENAR, Prefectura y PSA.</p>
+    <div class="hero__texto">
+      <h1 id="hero-title">Somos <span>Grupo Cundari</span></h1>
+      <p class="hero__claim">Consultoría, gestión y asesoramiento para empresas de seguridad privada.</p>
+      <p class="hero__lead">Vos ocupate de tu empresa. Nosotros la habilitamos y la mantenemos al día ante CABA, Provincia, RENAR, Prefectura y PSA.</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#contacto">Quiero que me asesoren</a>
-        <a class="btn btn--on-dark" href="diagnostico.html">Ver qué habilitaciones necesito</a>
+        <a class="btn btn--noche" href="#contacto">Quiero que me asesoren</a>
+        <a class="btn btn--contorno" href="diagnostico.html">Ver qué habilitaciones necesito</a>
       </div>
     </div>
-    <img class="hero__iso" src="assets/img/isotipo-negativo.webp" alt="" width="734" height="734">
+    <!-- Los aros retoman la idea del manual (envolver y proteger). Son un recurso gráfico, no el logo. -->
+    <div class="hero__aros">
+      <img src="assets/img/portada-circulo-900.webp" srcset="assets/img/portada-circulo-520.webp 520w, assets/img/portada-circulo-900.webp 900w" sizes="(min-width: 900px) 560px, 76vw" alt="Puerto Madero de noche, con el Puente de la Mujer" width="900" height="900" fetchpriority="high">
+      <svg viewBox="0 0 950 950" aria-hidden="true" focusable="false">
+        <circle class="aro aro--1" cx="475" cy="475" r="392" pathLength="100"/>
+        <circle class="aro aro--2" cx="475" cy="475" r="452" pathLength="100"/>
+      </svg>
+    </div>
   </div>
 </section>
 
