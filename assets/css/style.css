@@ -916,7 +916,18 @@ select.input {
 .calc__total output { font-size: var(--fs-lg); font-weight: 600; font-variant-numeric: tabular-nums; }
 .field--inline { grid-template-columns: 1fr auto; align-items: center; }
 .input--sm { width: 6rem; min-height: 40px; }
-@media (min-width: 900px) { .calc { padding: var(--sp-6); } .calc__grid { grid-template-columns: 1fr 1fr; gap: var(--sp-7); } }
+@media (min-width: 900px) { .calc { padding: var(--sp-6); } .calc__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-7); } }
+
+.calc__rows { display: grid; }
+.calc__row { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-4); padding: var(--sp-3) 0; border-bottom: 1px solid var(--line); }
+.calc__row label { font-size: var(--fs-sm); color: var(--text); line-height: 1.4; }
+.calc__row label span { display: block; font-size: var(--fs-xs); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.calc__row .input { width: 5rem; flex-shrink: 0; text-align: right; }
+
+/* Índice de la página de valores */
+.jump { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); margin-bottom: var(--sp-7); padding-block: var(--sp-3); border-block: 1px solid var(--line); font-size: var(--fs-sm); font-weight: 600; }
+.jump a { padding-block: var(--sp-1); }
+.fee-block, .calc { scroll-margin-top: calc(var(--header-h) + var(--sp-5)); }
 
 /* 5.20 Boletín ---------------------------------------------------------- */
 .newsletter { display: grid; gap: var(--sp-6); }
