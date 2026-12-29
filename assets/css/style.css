@@ -357,6 +357,12 @@ select.input {
 }
 .checkbox { display: inline-flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--text-secondary); }
 .checkbox input { width: 18px; height: 18px; accent-color: var(--brand-deep); }
+.stars { display: flex; gap: var(--sp-1); }
+.stars label { position: relative; display: inline-flex; padding: var(--sp-1); cursor: pointer; border-radius: var(--r-sm); }
+.stars input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.stars svg { width: 36px; height: 36px; fill: transparent; stroke: var(--brand-copper); stroke-width: 1.5; stroke-linejoin: round; }
+.stars label:has(input:checked) svg, .stars label:has(~ label input:checked) svg { fill: var(--brand-copper); }
+.stars label:focus-within { outline: 2px solid var(--focus); outline-offset: 1px; }
 .form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-4); }
 .form__legal { font-size: var(--fs-xs); color: var(--text-muted); max-width: 60ch; }
 .form-status { font-size: var(--fs-sm); min-height: 1.5em; }
