@@ -31,6 +31,7 @@ Grupo-Cundari.Sitio-Web/
 ├── novedades.html            Novedades + suscripción al boletín
 ├── quienes-somos.html · faq.html · privacidad.html (BORRADOR)
 ├── login.html                Portal (no habilitado) + vista de ejemplo del semáforo
+├── opinion.html              Opinión de clientes, se comparte por link (noindex)
 ├── baja.html                 Baja de comunicaciones (noindex)
 ├── feed.xml                  RSS de novedades
 ├── assets/
