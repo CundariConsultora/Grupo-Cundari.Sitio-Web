@@ -24,6 +24,7 @@ Grupo-Cundari.Sitio-Web/
 ├── _ocultas/                 Páginas armadas sin publicar (cobertura nacional)
 ├── diagnostico.html          Herramienta: ¿Qué habilitaciones necesito?
 ├── enlaces.html              Links oficiales por organismo
+├── _landing/                 "Próximamente" que muestra cundari.com.ar en Ferozo hasta el lanzamiento
 ├── _partes/                  Header y footer compartidos, scripts (no se publica)
 ├── calendario.html           Herramienta: vencimientos con fuente oficial
 ├── aranceles.html            Tablas + calculadora de aranceles
