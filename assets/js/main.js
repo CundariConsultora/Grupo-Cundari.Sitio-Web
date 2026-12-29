@@ -146,6 +146,18 @@
   /* ---------------------------------------------------------------------
      Formularios (Web3Forms)
      --------------------------------------------------------------------- */
+  // Copia en la planilla de Google: data-planilla es la URL de envío del Google Form
+  // y data-planilla-campos relaciona cada campo del formulario con su "entry" allá.
+  function guardarCopia(form) {
+    var url = form.getAttribute('data-planilla');
+    if (!url) return;
+    var datos = Object.fromEntries(new FormData(form));
+    var campos = JSON.parse(form.getAttribute('data-planilla-campos'));
+    var cuerpo = new URLSearchParams();
+    Object.keys(campos).forEach(function (n) { cuerpo.append('entry.' + campos[n], datos[n] || ''); });
+    fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true, body: cuerpo }).catch(function () { /* ya salió por mail */ });
+  }
+
   document.querySelectorAll('form[data-web3forms]').forEach(function (form) {
     var status = form.querySelector('.form-status');
     var button = form.querySelector('button[type="submit"]');
@@ -168,6 +180,7 @@
         .then(function (res) { return res.json(); })
         .then(function (data) {
           if (!data.success) throw new Error(data.message || 'Error');
+          guardarCopia(form);
           form.reset();
           status.classList.add('is-success');
           status.textContent = form.getAttribute('data-success');

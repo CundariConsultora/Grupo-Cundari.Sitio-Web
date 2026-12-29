@@ -93,7 +93,7 @@ SVG embebidos en el HTML (sin Font Awesome):
 
 ## Formularios
 
-Contacto, baja y desuscripción de servicios se envían por [Web3Forms](https://web3forms.com). La lógica está en `main.js` (formularios con el atributo `data-web3forms`). El formulario de contacto acepta `?tramite=caba|pba|renar|pna|proteccion-datos|capacitacion|otras` para preseleccionar el trámite.
+Contacto, baja y desuscripción de servicios se envían por [Web3Forms](https://web3forms.com). La lógica está en `main.js` (formularios con el atributo `data-web3forms`). El formulario de opinión (`opinion.html`) guarda además una copia en una planilla de Google, a través de un Google Form (atributos `data-planilla` y `data-planilla-campos`). El formulario de contacto acepta `?tramite=caba|pba|renar|pna|proteccion-datos|capacitacion|otras` para preseleccionar el trámite.
 
 ## Pendientes / a confirmar
 
