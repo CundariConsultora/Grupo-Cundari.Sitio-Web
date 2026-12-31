@@ -467,6 +467,8 @@ select.input {
 .rebrand { background: var(--brand-dark); color: #fff; font-size: var(--fs-sm); }
 .rebrand .container { display: block; padding-block: var(--sp-2); text-align: center; }
 .rebrand a { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
+.rebrand__15 { white-space: nowrap; font-weight: 600; }
+@media (max-width: 480px) { .rebrand__15 { display: block; white-space: normal; } }
 .marca { display: grid; gap: var(--sp-5); align-items: center; }
 .marca img { width: 120px; height: auto; }
 @media (min-width: 700px) { .marca { grid-template-columns: auto 1fr; gap: var(--sp-7); } .marca img { width: 180px; } }
@@ -498,6 +500,7 @@ select.input {
 .site-footer__grid { display: grid; gap: var(--sp-6); padding-block: var(--sp-6); grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 .site-footer__title { font-size: var(--fs-sm); color: #fff; font-weight: 600; margin-bottom: var(--sp-3); letter-spacing: 0; }
 .site-footer__list { display: grid; gap: var(--sp-2); }
+.site-footer__15 { flex-basis: 100%; }
 .site-footer__bottom {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--sp-4);
   padding-top: var(--sp-5); border-top: 1px solid var(--on-dark-line); font-size: var(--fs-xs);
