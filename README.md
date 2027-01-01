@@ -30,7 +30,7 @@ Grupo-Cundari.Sitio-Web/
 ├── aranceles.html            Tablas + calculadora de aranceles
 ├── guia-vigilador.html       Guía para postulantes (para compartir)
 ├── novedades.html            Novedades + suscripción al boletín
-├── quienes-somos.html · faq.html · privacidad.html (BORRADOR)
+├── quienes-somos.html · faq.html · privacidad.html
 ├── login.html                Portal (no habilitado) + vista de ejemplo del semáforo
 ├── opinion.html              Opinión de clientes, se comparte por link (noindex)
 ├── baja.html                 Baja de comunicaciones (noindex)
@@ -99,7 +99,7 @@ Contacto, baja y desuscripción de servicios se envían por [Web3Forms](https://
 
 - [ ] **Testimonios:** los tres de la portada son de ejemplo. Reemplazarlos por reales y autorizados.
 - [ ] **Casos resueltos:** la sección está lista pero comentada en `index.html` (buscar `CASOS RESUELTOS`). Completar con casos reales y descomentar.
-- [ ] **Política de privacidad:** borrador. Validar con asesoría legal; completar razón social, CUIT y plazo de conservación.
+- [ ] **Política de privacidad:** completa desde el 1/1/2027 (razón social, CUIT y 2 años de conservación, definidos por Mauro). Sin revisión de asesoría legal.
 - [ ] **Unidad Tarifaria del 1.er trimestre 2027:** cargarla en `assets/js/datos.js` cuando se publique.
 - [ ] **Dictámenes técnicos:** falta toda la descripción del servicio (hoy muestra un aviso).
 - [ ] **Capacitación:** modalidad, sedes y aranceles de los cursos.
